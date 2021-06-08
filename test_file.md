@@ -21,10 +21,10 @@ The inputs schema defines how a job submitted to the job endpoint can be submitt
 ### Optimization
 
 |                      | Type          | Min   | Max   | Default | Description                                                  |
-| :------------------- | :------------ | :---- | :---- | ------: | :----------------------------------------------------------- |
-| timeout_seconds      | Integer       | 1.0   | 420.0 |     420 | The number of seconds allowed before the optimization times out. |
-| time_steps_per_hour  | Integer       |       |       |       1 |                                                              |
-| optimality_tolerance | List of Float | 1e-05 | 10.0  |   0.001 | The threshold for the difference between the solution's objective value and the best possible value at which the solver terminates |
+| :------------------- | :------------ | :---- | :---- | :------ | :----------------------------------------------------------- |
+| timeout_seconds      | Integer       | 1.0   | 420.0 | 420     | The number of seconds allowed before the optimization times out. |
+| time_steps_per_hour  | Integer       |       |       | 1       |                                                              |
+| optimality_tolerance | List of Float | 1e-05 | 10.0  | 0.001   | The threshold for the difference between the solution's objective value and the best possible value at which the solver terminates |
 
 ### Site
 
@@ -39,6 +39,21 @@ The inputs schema defines how a job submitted to the job endpoint can be submitt
 | outdoor_air_temp_degF            | List of Float |        |              |                                                              | list    |
 | elevation_ft                     | List of Float | 0.0    | 15000.0      | Site elevation (above sea sevel), units of feet.             | 0.0     |
 | renewable_electricity_energy_pct | List of Float |        |              |                                                              |         |
+
+### Financial
+
+|                                       | Type          | Min  | Max       | Default | Description                                                  |
+| :------------------------------------ | :------------ | :--- | :-------- | :------ | :----------------------------------------------------------- |
+| analysis_years                        | Integer       | 1.0  | 75.0      | 25      | Analysis period in years. Must be integer.                   |
+| escalation_pct                        | List of Float | -1.0 | 1.0       | 0.023   | Annual nominal utility electricity cost escalation rate.     |
+| om_cost_escalation_pct                | List of Float | -1.0 | 1.0       | 0.025   | Annual nominal O&M cost escalation rate                      |
+| offtaker_discount_pct                 | List of Float | 0.0  | 1.0       | 0.083   | Nominal energy offtaker discount rate. In single ownership model the offtaker is also the generation owner. |
+| offtaker_tax_pct                      | List of Float | 0.0  | 0.999     | 0.26    | Host tax rate                                                |
+| value_of_lost_load_us_dollars_per_kwh | List of Float | 0.0  | 1000000.0 | 100     | Value placed on unmet site load during grid outages. Units are US dollars per unmet kilowatt-hour. The value of lost load (VoLL) is used to determine the avoided outage costs by multiplying VoLL [$/kWh] with the average number of hours that the critical load can be met by the energy system (determined by simulating outages occuring at every hour of the year), and multiplying by the mean critical load. |
+| microgrid_upgrade_cost_pct            | List of Float | 0.0  | 1.0       | 0.3     | Additional cost, in percent of non-islandable capital costs, to make a distributed energy system islandable from the grid and able to serve critical loads. Includes all upgrade costs such as additional laber and critical load panels. |
+| third_party_ownership                 |               |      |           | False   | Specify if ownership model is direct ownership or two party. In two party model the offtaker does not purcharse the generation technologies, but pays the generation owner for energy from the generator(s). |
+| owner_discount_pct                    | List of Float | 0.0  | 1.0       | 0.083   | Nominal generation owner discount rate. Used for two party financing model. In two party ownership model the offtaker does not own the generator(s). |
+| owner_tax_pct                         | List of Float | 0.0  | 0.999     | 0.26    | Generation owner tax rate. Used for two party financing model. In two party ownership model the offtaker does not own the generator(s). |
 
 ### LoadProfile
 
