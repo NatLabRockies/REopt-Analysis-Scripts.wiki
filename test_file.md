@@ -1,4 +1,12 @@
-# Schema 
+# API Inputs 
+
+ - [Scenario](#Scenario)
+ - [Optimization](#Optimization)
+ - [Site](#Site)
+ - [Financial](#Financial)
+ - [LoadProfile](#LoadProfile)
+ - [ElectricTariff](#ElectricTariff)
+ # Schema 
 
 The /job endpoint accepts and responds with a JSON post of a Scenario, a set of nested input parameters. At each level in the Scenario, capitalized directory names are associated with sets of lowercase attribute names and values (as well as possible capitalized subdirectories). Any missing attribute values that are not required will be filled in with default values as described in the tables below. 
 
@@ -6,7 +14,7 @@ The /job endpoint accepts and responds with a JSON post of a Scenario, a set of 
 
 The inputs schema defines how a job submitted to the job endpoint can be submitted. Inputs are replicated in results responses to make rerunning and validating jobs easier.) 
 
-### Scenario
+### <a name=Scenario></a>Scenario 
 
 |                  | Dependency | Type    | Default              | Description                                                  |
 | :--------------- | :--------- | :------ | :------------------- | :----------------------------------------------------------- |
@@ -18,7 +26,7 @@ The inputs schema defines how a job submitted to the job endpoint can be submitt
 | **status**       |            | String  |                      |                                                              |
 | **created**      |            |         |                      |                                                              |
 
-### Optimization
+### <a name=Optimization></a>Optimization 
 
 |                          | Dependency | Type          | Min   | Max   | Default | Description                                                  |
 | :----------------------- | :--------- | :------------ | :---- | :---- | :------ | :----------------------------------------------------------- |
@@ -26,7 +34,7 @@ The inputs schema defines how a job submitted to the job endpoint can be submitt
 | **time_steps_per_hour**  |            | Integer       |       |       | 1       |                                                              |
 | **optimality_tolerance** |            | List of Float | 1e-05 | 10.0  | 0.001   | The threshold for the difference between the solution's objective value and the best possible value at which the solver terminates |
 
-### Site
+### <a name=Site></a>Site 
 
 |                                      | Dependency | Type          | Min    | Max          | Description                                                  | Default |
 | :----------------------------------- | :--------- | :------------ | :----- | :----------- | :----------------------------------------------------------- | :------ |
@@ -40,7 +48,7 @@ The inputs schema defines how a job submitted to the job endpoint can be submitt
 | **elevation_ft**                     |            | List of Float | 0.0    | 15000.0      | Site elevation (above sea sevel), units of feet.             | 0.0     |
 | **renewable_electricity_energy_pct** |            | List of Float |        |              |                                                              |         |
 
-### Financial
+### <a name=Financial></a>Financial 
 
 |                                           | Dependency | Type          | Min  | Max       | Default | Description                                                  |
 | :---------------------------------------- | :--------- | :------------ | :--- | :-------- | :------ | :----------------------------------------------------------- |
@@ -55,7 +63,7 @@ The inputs schema defines how a job submitted to the job endpoint can be submitt
 | **owner_discount_pct**                    |            | List of Float | 0.0  | 1.0       | 0.083   | Nominal generation owner discount rate. Used for two party financing model. In two party ownership model the offtaker does not own the generator(s). |
 | **owner_tax_pct**                         |            | List of Float | 0.0  | 0.999     | 0.26    | Generation owner tax rate. Used for two party financing model. In two party ownership model the offtaker does not own the generator(s). |
 
-### LoadProfile
+### <a name=LoadProfile></a>LoadProfile 
 
 |                                                              | Dependency             | Description                                                  | Type          | Default | Min  | Max         |
 | :----------------------------------------------------------- | :--------------------- | :----------------------------------------------------------- | :------------ | :------ | :--- | :---------- |
@@ -75,7 +83,7 @@ The inputs schema defines how a job submitted to the job endpoint can be submitt
 | **critical_load_pct**                                        |                        | Critical load factor is multiplied by the typical load to determine the critical load that must be | List of Float | 0.5     | 0.0  | 2.0         |
 | **outage_is_major_event**                                    |                        | Boolean value for if outage is a major event, which affects the avoided_outage_costs_us_dollars. If |               | True    |      |             |
 
-### ElectricTariff
+### <a name=ElectricTariff></a>ElectricTariff 
 
 |                                                              | Dependency                                           | Description                                                  | Type          | Default | Min  | Max          |
 | :----------------------------------------------------------- | :--------------------------------------------------- | :----------------------------------------------------------- | :------------ | :------ | :--- | :----------- |
@@ -110,4 +118,3 @@ The inputs schema defines how a job submitted to the job endpoint can be submitt
 | **doe_reference_name**                                       |                                                      |                                                              | String        | list    |      |              |
 | **percent_share**                                            |                                                      | Percentage share of the types of building for creating hybrid simulated building and campus profiles. | List of Float | list    | 0.0  | 100.0        |
 | **chiller_cop**                                              |                                                      | Existing electric chiller system coefficient of performance - conversion of electricity to usable cooling thermal energy | List of Float |         | 0.0  | 20.0         |
-
