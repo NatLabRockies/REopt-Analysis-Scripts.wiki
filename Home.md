@@ -1,10 +1,7 @@
 ## Welcome to the REopt-API-Analysis wiki!
-
-This wiki is a work in progress. Check back soon for a full documentation. 
-
-For now please see https://developer.nrel.gov/docs/energy-optimization/reopt-v1/
-
 **NOTE:** The documentation in this wiki is for _using_ the API. For documentation on developing the REopt Lite API please go [here](https://github.com/NREL/REopt_Lite_API/wiki).
+
+The REopt Lite™ API recommends an optimal mix of renewable energy, conventional generation, and energy storage technologies to meet cost savings and energy performance goals, including the hourly optimal operation of the system. In addition to this API, the [REopt Lite™ Tool](https://reopt.nrel.gov/tool) provides an interface for interactively setting up input parameters. [Click here](https://reopt.nrel.gov/) for more information about the REopt™ model.
 
 ## Accessing the API
 The API is hosted at `https://developer.nrel.gov/api/reopt`. In order to access the API [you need to get an API key](https://developer.nrel.gov/signup). Once you have a key you can access the API with something like:
@@ -14,7 +11,7 @@ The API is hosted at `https://developer.nrel.gov/api/reopt`. In order to access 
 You will have to replace `DEMO_KEY` with your own key (the `DEMO_KEY` only allows a few hits per day).
 
 ## Running a REopt "job" in the API
-The REopt API includes many endpoints. However, the main use case is running an optimization job and getting the results of the job, which is a two-step process.
+The REopt API [includes many endpoints](https://github.com/NREL/REopt-API-Analysis/wiki/Endpoints). However, the main use case is running an optimization job and getting the results of the job, which is a two-step process.
 
 ### Step 1: POST a job
 First, you POST your REopt Scenario to the job endpoint, i.e. ht<span>tps://</span>developer.nrel.gov/api/reopt/stable/job.
