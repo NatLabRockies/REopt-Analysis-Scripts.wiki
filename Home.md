@@ -16,6 +16,7 @@ You will have to replace `DEMO_KEY` with your own key (the `DEMO_KEY` only allow
 ## Running a REopt "job" in the API
 The REopt API includes many endpoints. However, the main use case is running an optimization job and getting the results of the job, which is a two-step process.
 
+### Step 1: POST a job
 First, you POST your REopt Scenario to the job endpoint, i.e. ht<span>tps://</span>developer.nrel.gov/api/reopt/stable/job.
 POST'ing can be done with many tools. This repository includes python functions to make it easy to POST your jobs to the API.
 
@@ -24,8 +25,19 @@ The `job` endpoint will return a `run_uuid` in JSON format, like
 {"run_uuid": "288523d9-b3ca-491b-a490-27b10c384ce1"}
 ```
 
+[Go here](https://github.com/NREL/REopt-API-Analysis/wiki/Job-Inputs) for information on all the inputs for a job.
+
+### Step 2: GET results
 The second step is to `GET` your results at the `results` endpoint using your `run_uuid`. The URL will look like:
 
 ht<span>tps://</span>developer.nrel.gov/api/reopt/stable/job/288523d9-b3ca-491b-a490-27b10c384ce1/results
 
-Note that it can take some time to optimize your Scenario. While the job is running the `Scenario.status` will be "Optimizing...". Once the job is complete the status will be "optimal" (assuming no problems were encountered). 
+Note that it can take some time to optimize your Scenario. While the job is running the `Scenario.status` will be "Optimizing...". Once the job is complete the status will be "optimal" (assuming no problems were encountered).
+
+The API response will contain three top level keys:
+- "inputs": all of the inputs that you provided in addition to all the other default values that were used;
+- "outputs": the optimization results; and
+- "messages": information on input validation as well as errors if they occured.
+
+[Go here](https://github.com/NREL/REopt-API-Analysis/wiki/Job-Outputs) for information on all the outputs for a job.
+
