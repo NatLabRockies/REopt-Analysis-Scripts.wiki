@@ -1,6 +1,61 @@
+# Structural Simplifications
 
-- flattened the input/output structure (i.e. everything that was in Site is now at top level, as well as Site)
-- no longer have to set max_kw=0 to turn off technology
+## From nested to flat structure
+The inputs structure in v1 is "nested", like so:
+```
+{
+  "Scenario": {
+    "timeout_seconds": 400,
+    "Site": {
+      "latitude": 30.1,
+      ...,
+      "PV": {
+        ...
+      }
+      ...
+    }
+  }
+}
+```
+where the `PV` is within `Site`, and the `Site` is within the `Scenario`.
+
+In v2 the input (and output) JSON structure has been "flattened" like so:
+```
+{
+  "Scenario": {
+    "timeout_seconds": 400
+  },
+  "Site": {
+      "latitude": 30.1,
+      ...
+  },
+  "PV": {
+    ...
+  }
+  ...
+}
+```
+such that no capital case keys are contained within another capital case key.
+
+## No longer have to set `max_kw=0` to "turn off" technology
+In v1, to exclude `Wind` from the candidate technologies one would have to explicitly set its `max_kw=0` like so:
+```
+{
+  "Scenario": {
+    ...
+    "Site": {
+      ...,
+      "Wind": {
+        "max_kw": 0
+      }
+      ...
+    }
+  }
+}
+```
+In v2, simply excluding the "Wind" key from the job POST will exclude `Wind` from the optimization. 
+
+# Name clarifications and simplifications
 - removed *_us_dollars* from inputs/outputs
 - moved any inputs that are not needed for REopt optimization to Scenario
     - moved Site.address to Scenario
