@@ -27,6 +27,14 @@ After POST'ing a valid job you will receive a `run_uuid`. Once your status is "o
 ```
 {"run_uuid": "288523d9-b3ca-491b-a490-27b10c384ce1"}
 ```
+An optional input is "bau" for business-as-usual, which is a boolean. For example, a POST as follows:
+```
+{
+    "run_uuid": "288523d9-b3ca-491b-a490-27b10c384ce1",
+    "bau": true
+}
+```
+will also calculate the resilience statistics for the bau scenario. Note that if the bau scenario does not have any existing capacities (such as an existing `Generator` or `PV` system) then the survivability probabilities will all be zero.
 
 ## host/stable/outagesimjob/`run_uuid`/results
 #### HTTP method: GET
