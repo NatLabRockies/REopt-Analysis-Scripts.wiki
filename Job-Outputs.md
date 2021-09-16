@@ -1,1 +1,1 @@
-## TODO document and link to nested_outputs (v2 models)
+The output keys provided by the job endpoint are [documented in the API code](https://github.com/NREL/REopt_Lite_API/blob/master/reo/nested_outputs.py).
