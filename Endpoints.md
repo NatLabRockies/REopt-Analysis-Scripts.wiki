@@ -93,3 +93,78 @@ When load_type is 'cooling', a LoadProfileChillerThermal is constructed. Query p
 **Note:** monthly_tonhour can be a list of 12 values (e.g. [100,200,350,400,600,900,1000,1200,600,500,400,300]) or broken out into 12 0-indexed parameters (i.e. monthly_tonhour[0]=100,monthly_tonhour[0]=200,monthly_tonhour[0]=350,...). Also, if neither annual_tonhour or monthly_tonhour are provided, a default annual energy consumption will be assumed based on the CRB dataset. Furthermore, if max_thermal_factor_on_peak_load is not provided, the default as specified in  will be used. A default chiller_cop will also be calculated based on the load if one is not provided.
 
 When load_type is 'heating' and the input parameters as described have been provided, response attributes include: loads_ton, annual_tonhour, min_ton, mean_ton, max_ton, chiller_cop
+
+#### Cooling Alternate Format
+When load_type is 'cooling', a LoadProfileChillerThermal load profile can be returned as a percentage of total load for a default CRB profile, using these alternative query parameters:
+- load_type
+- doe_reference_name
+- latitude
+- longitude
+- annual_fraction
+- monthly_fraction (alternative to annual_fraction)
+Note: monthly_fraction can be a list of 12 values (e.g. [0.25,0.15,0.25,0.2,0.2,0.2,0.45,0.5,0.35,0.3,0.3,0.25,]) or broken out into 12 0-indexed parameters (i.e. monthly_fraction[0]=0.25,monthly_fraction[0]=0.15,monthly_fraction[0]=0.25,...). When load_type is 'heating' and the input parameters as described have been provided, response attributes include: loads_fraction, annual_fraction, min_fraction, mean_fraction, max_fraction.
+
+## host/stable/generator_efficiency
+#### HTTP method: GET
+Provides the `Generator` efficiency (slope_gal_per_kwh and intercept_gal_per_hr) for a given nameplate capacity.
+Query parameters include:
+- generator_kw
+
+## host/stable/emissions_profile
+#### HTTP method: GET
+Provides the ElectricTariff hourly emissions profile in pounds of carbon dioxide per kilowatt for a given location. Query parameters include:
+- latitude
+- longitude
+
+## host/stable/chp_defaults
+#### HTTP method: GET
+Returns defaults including: prime_mover, size_class, hw_or_steam, default_inputs, chp_size_based_on_avg_heating_load_kw, size_class_bounds. Query parameters include:
+- existing_boiler_production_type_steam_or_hw
+- avg_boiler_fuel_load_mmbtu_per_hr
+- prime_mover
+- size_class
+**Note:** Must provide either existing_boiler_production_type_steam_or_hw and avg_boiler_fuel_load_mmbtu_per_hr or prime_mover.
+
+## host/stable/loadprofile_chillerthermal_chiller_cop
+#### HTTP method: GET
+Provides the COP of an ElectricChiller subject to a maximum cooling load, as well as a ton-hour to kilowatt-thermal conversion factor. Query parameters include:
+- max_kw
+- max_ton
+- max_thermal_factor_on_peak_load
+Must provide either max_kw or max_ton. By default, max_thermal_factor_on_peak_load is 1.25.
+
+## host/stable/absorption_chiller_defaults
+#### HTTP method: GET
+Provides COP (and electric COP) subject to hot_water_or_steam and/or prime_mover inputs, as well as the installed_cost_us_dollars_per_ton and om_cost_us_dollars_per_ton of a system based on the peak cooling thermal load. Query parameters include:
+- max_cooling_load_tons
+- hot_water_or_steam
+- prime_mover
+Note that hot_water_or_steam and prime_mover are optional. The default value for hot_water_or_steam is hot_water. If hot_water_or_steam is provided, prime_mover is not used. If hot_water_or_steam is NOT provided and prime_mover is, prime_mover will refer to Boiler prime mover defaults.
+
+## host/stable/schedule_stats
+#### HTTP method: GET
+Returns parameters for defining and summarizing  unavailability periods, including formatted_datetime_periods (ISO 8601 YYYY-MM-DDThh format) and weekday_weekend_total_hours_by_month, a summary of a yearly profile that calculates weekday, weekend, and total hours by month. Query parameters include:
+- year
+- chp_prime_mover
+- chp_unavailability_periods
+Note, chp_prime_mover is required if chp_unavailability_periods is not provided, otherwise not required or used. Also, chp_unavailability_periods is list of dictionaries, one dict per unavailability period (as defined in the CHP input attributes).
+
+## host/stable/user/`user_uuid`/summary
+#### HTTP method: GET
+Returns a summary of optimization jobs for a specific user. For each job, the follow attributes are reported:
+- run_uuid
+- status
+- created (date)
+- description
+- focus
+- address
+- urdb_rate_name
+- doe_reference_name
+- npv_us_dollars
+- net_capital_costs
+- year_one_savings_us_dollars
+- pv_kw
+- wind_kw
+- gen_kw
+- batt_kw
+- batt_kwh
