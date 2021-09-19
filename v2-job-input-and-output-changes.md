@@ -81,4 +81,5 @@ In v2, simply excluding the "Wind" key from the job POST will exclude `Wind` fro
 - `average_yearly_`* outputs -> `average_annual_`* (v1 has a mix of yearly and annual)
 - if `_bau` was not at end of name it is now (eg. `average_yearly_energy_produced_bau_kwh` -> `average_yearly_energy_producedkwh_bau`)
 - `initial_capital_costs` -> `initial_capital_costs_before_incentives`
+- `add_blended_rates_to_urdb_rate` -> `add_monthly_rates_to_urdb_rate`
 
