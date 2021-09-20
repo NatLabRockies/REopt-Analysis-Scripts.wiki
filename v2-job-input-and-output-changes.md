@@ -70,6 +70,7 @@ In v2, simply excluding the "Wind" key from the job POST will exclude `Wind` fro
     - Site.outdoor_air_temp_degF
 - moved power and energy outputs related to the grid from `ElectricTariff` to `ElectricUtility`
 - removed *`_us_dollars`* from inputs/outputs
+- changed all output keys starting with "total_" or "net_" to "lifecycle_" (except "net_present_cost")
 - `Financial.total_om_costs` and `Financial.year_one_om_costs` -> *`_after_tax` appended to name for clarity
 - `existing_gen_*` Generator outputs now just have `_bau` appended to the name (removed `existing_gen_`)
 - existing_pv_om_cost -> PV.total_om_cost_bau
