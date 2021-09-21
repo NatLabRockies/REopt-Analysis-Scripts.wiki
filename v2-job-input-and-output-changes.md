@@ -56,6 +56,13 @@ In v1, to exclude `Wind` from the candidate technologies one would have to expli
 In v2, simply excluding the "Wind" key from the job POST will exclude `Wind` from the optimization. 
 
 # Name clarifications and simplifications
+
+<!-- TODO AFTER DEPLOY DEV
+The latest v2 inputs and outputs format for the `job` endpoint can be retrieved from the API via:
+- **Inputs**: https://developer.nrel.gov/api/reopt/dev/job/inputs?api_key=demo_key
+- **Outputs**: https://developer.nrel.gov/api/reopt/dev/job/inputs?api_key=demo_key
+-->
+
 - `LoadProfile` -> `ElectricLoad`
 - new `ElectricUtility` input structure for outage related inputs, net metering and interconnection limits
 - new `Settings` input structure for high level input values (moved from `Scenario`) such as:
