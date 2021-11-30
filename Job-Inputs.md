@@ -1,6 +1,4 @@
-# NOTE: Updates to the default values will occur on November 17th, 2021. When defaults change the optimal results can change for the same inputs if your job POST does not over-ride default values.
-
-An optimization job is created by POST'ing your Scenario to the job endpoint (TODO page for all endpoints).
+An optimization job is created by POST'ing your Scenario to the job endpoint.
 
 The [structure of a Scenario](https://github.com/NREL/REopt_Lite_API/blob/master/reo/nested_inputs.py) is shown in the API code, which also contains descriptions, defaults, and minimum/maximum values of the inputs.
 
