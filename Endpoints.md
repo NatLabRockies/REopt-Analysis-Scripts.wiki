@@ -7,7 +7,7 @@ The next directory of any URL is determined by which version of the API you wish
 #### We will use **stable/** in all of the following examples.
 
 # Analysis Endpoints
-The analysis endpoints facilitate posting a REopt™ analysis job, retrieving the results, downloading a proforma, and obtaining some statistics related to how long a given energy system can meet a site critical load during electrical outages.
+The analysis endpoints facilitate posting a REopt® analysis job, retrieving the results, downloading a proforma, and obtaining some statistics related to how long a given energy system can meet a site critical load during electrical outages.
 
 ## host/stable/job
 #### HTTP method: POST
