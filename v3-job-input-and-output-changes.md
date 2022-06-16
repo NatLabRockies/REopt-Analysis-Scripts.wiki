@@ -58,8 +58,8 @@ In v3, simply excluding the "Wind" key from the job POST will exclude `Wind` fro
 # Name clarifications and simplifications
 
 The latest v3 inputs and outputs format for the `job` endpoint can be retrieved from the API via:
-- **Inputs**: https://developer.nrel.gov/api/reopt/dev/job/inputs?api_key=demo_key
-- **Outputs**: https://developer.nrel.gov/api/reopt/dev/job/inputs?api_key=demo_key
+- **Inputs**: https://developer.nrel.gov/api/reopt/dev/job/inputs?api_key=DEMO_KEY
+- **Outputs**: https://developer.nrel.gov/api/reopt/dev/job/inputs?api_key=DEMO_KEY
 
 - `LoadProfile` -> `ElectricLoad`
 - new `ElectricUtility` input structure for outage related inputs, net metering and interconnection limits
