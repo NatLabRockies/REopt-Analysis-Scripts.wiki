@@ -3,6 +3,8 @@
 
 The REopt API recommends an optimal mix of renewable energy, conventional generation, and energy storage technologies to meet cost savings and energy performance goals, including the hourly optimal operation of the system. In addition to this API, the [REopt Web Tool](https://reopt.nrel.gov/tool) provides an interface for interactively setting up input parameters. [Click here](https://reopt.nrel.gov/) for more information about the REopt model.
 
+Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussions) for general usage questions.
+
 ## Accessing the API
 The API is hosted at `https://developer.nrel.gov/api/reopt`. In order to access the API [you need to get an API key](https://developer.nrel.gov/signup). Once you have a key you can access the API with something like:
 
@@ -39,4 +41,4 @@ The API response will contain three top level keys:
 [Go here](https://github.com/NREL/REopt-API-Analysis/wiki/Job-Outputs) for information on all the outputs for a job.
 
 
-NOTE: The REopt® web tool is dropping the “Lite” from its name to better reflect its status as a comprehensive techno-economic optimization tool that evaluates the economics of distributed solar, wind, battery storage, combined heat and power, geothermal heat pumps, modeled greenhouse gas reductions, and more. Read about [REopt's evolution](https://www.nrel.gov/news/program/2022/reopt-is-not-lite-anymore.html).
+NOTE: The REopt® web tool has dropped “Lite” from its name to better reflect its status as a comprehensive techno-economic optimization tool that evaluates the economics of distributed solar, wind, battery storage, combined heat and power, geothermal heat pumps, modeled greenhouse gas reductions, and more. Read about [REopt's evolution](https://www.nrel.gov/news/program/2022/reopt-is-not-lite-anymore.html).
