@@ -11,11 +11,11 @@ def swapPositions(list, pos1, pos2):
 
 
 def extract_info(str_file):
-    str_file = re.split('(class )', str_file)
-    str_file.pop(0)
+    str_file = re.split('(class )', str_file)  # list of strings
+    str_file.pop(0)  # remove copy right info
     str_file_ = str()
     for k in str_file:
-        str_file_ += k
+        str_file_ += k  # why append all strings back together?
     str_file = str_file_
     rows = re.findall('^    [a-zA-Z0-9_=]+', str_file, flags=re.MULTILINE)
     columns = re.split('^    [a-zA-Z0-9_=]+', str_file, flags=re.MULTILINE)

@@ -3,7 +3,7 @@ The root URL for accessing the API is **ht<span>tps://</span>developer.nrel.gov/
 #### All other URL's build on top of this one, which we will designate as **host**.
 
 # API Versions
-The next directory of any URL is determined by which version of the API you wish to access. The safest and recommended directory is the **stable/** directory. The **stable/** directory currently points to **v1/**. The second version of the API is under development and will be accessible via **v2/** or **dev/** very soon. 
+The next directory of any URL is determined by which version of the API you wish to access. The safest and recommended directory is the **stable/** directory. The **stable/** directory currently points to **v2/**. The third version of the API is under development and will be accessible via **v3/** and is available now under the **dev/** directory. 
 #### We will use **stable/** in all of the following examples.
 
 # Analysis Endpoints
