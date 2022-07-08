@@ -45,14 +45,14 @@ This page explains how REopt inputs have changed from legacy REO API to new v3 R
 | NewBoiler | macrs_option_years | Boiler | macrs_option_years |
 | NewBoiler | macrs_bonus_pct | Boiler | macrs_bonus_pct |
 | Scenario | off_grid_flag | Settings | off_grid_flag |
-|  |  | Financial | offgrid_other_capital_costs |
-|  |  | Financial | offgrid_other_annual_costs |
-|  |  | ElectricLoad | operating_reserve_required_pct |
-|  |  | ElectricLoad | min_load_met_annual_pct |
-|  |  | PV | operating_reserve_required_pct |
-|  |  | Generator | replacement_year |
+| Financial | other_capital_costs_us_dollars | Financial | offgrid_other_capital_costs |
+| Financial  | other_annual_costs_us_dollars_per_year  | Financial | offgrid_other_annual_costs |
+| LoadProfile | sr_required_pct | ElectricLoad | operating_reserve_required_pct |
+| LoadProfile | min_load_met_pct | ElectricLoad | min_load_met_annual_pct |
+| PV | sr_required_pct | PV | operating_reserve_required_pct |
+| Generator | useful_life_years | Generator | replacement_year |
 |  |  | Generator | replace_cost_per_kw |
-|  |  | ElectricTariff | coincident_peak_load_active_time_steps |
+| ElectricTariff | coincident_peak_load_active_timesteps | ElectricTariff | coincident_peak_load_active_time_steps |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
@@ -63,47 +63,47 @@ This section the transition of output JSON between legacy REO and v3 REopt API. 
 
 | REO field parent | REO field name | JOB field parent | JOB field name |
 | ----------- | ----------- | ----------- | ----------- |
-|  |  | Generator | average_annual_fuel_used_gal |
-|  |  | Generator | year_one_variable_om_cost_before_tax |
-|  |  | Generator | year_one_fuel_cost_before_tax |
-|  |  | Generator | year_one_fixed_om_cost_before_tax |
-|  |  | Generator | lifecycle_variable_om_cost_after_tax |
-|  |  | Generator | lifecycle_fuel_cost_after_tax |
-|  |  | Generator | lifecycle_fixed_om_cost_after_tax |
+| Generator | fuel_used_gal | Generator | average_annual_fuel_used_gal |
+| Generator | year_one_variable_om_cost_us_dollars | Generator | year_one_variable_om_cost_before_tax |
+| Generator | year_one_fuel_cost_us_dollars | Generator | year_one_fuel_cost_before_tax |
+| Generator | year_one_fixed_om_cost_us_dollars | Generator | year_one_fixed_om_cost_before_tax |
+| Generator | total_variable_om_cost_us_dollars | Generator | lifecycle_variable_om_cost_after_tax |
+| Generator | total_fuel_cost_us_dollars | Generator | lifecycle_fuel_cost_after_tax |
+| Generator | total_fixed_om_cost_us_dollars | Generator | lifecycle_fixed_om_cost_after_tax |
 |  |  | Wind | lifecycle_om_cost_after_tax |
 |  |  | Wind | year_one_om_cost_before_tax |
 |  |  | PV | lifecycle_om_cost_after_tax |
-|  |  | ElectricTariff | year_one_coincident_peak_cost_before_tax |
-|  |  | ElectricTariff | year_one_coincident_peak_cost_before_tax_bau |
-|  |  | ElectricTariff | lifecycle_coincident_peak_cost_after_tax |
-|  |  | ElectricTariff | lifecycle_coincident_peak_cost_after_tax_bau |
-|  |  | ElectricTariff | year_one_chp_standby_cost_before_tax |
-|  |  | ElectricTariff | lifecycle_chp_standby_cost_after_tax |
-|  |  | ElectricTariff | year_one_energy_cost_before_tax  |
-|  |  | ElectricTariff | year_one_demand_cost_before_tax  |
-|  |  | ElectricTariff | year_one_fixed_cost_before_tax  |
-|  |  | ElectricTariff | year_one_min_charge_adder_before_tax  |
-|  |  | ElectricTariff | year_one_energy_cost_before_tax_bau |
-|  |  | ElectricTariff | year_one_demand_cost_before_tax_bau |
-|  |  | ElectricTariff | year_one_fixed_cost_before_tax_bau |
-|  |  | ElectricTariff | year_one_min_charge_adder_before_tax_bau |
-|  |  | ElectricTariff | lifecycle_energy_cost_after_tax |
-|  |  | ElectricTariff | lifecycle_demand_cost_after_tax |
-|  |  | ElectricTariff | lifecycle_fixed_cost_after_tax |
-|  |  | ElectricTariff | lifecycle_min_charge_adder_after_tax |
-|  |  | ElectricTariff | lifecycle_energy_cost_after_tax_bau |
-|  |  | ElectricTariff | lifecycle_demand_cost_after_tax_bau |
-|  |  | ElectricTariff | lifecycle_fixed_cost_after_tax_bau |
-|  |  | ElectricTariff | lifecycle_min_charge_adder_after_tax_bau |
-|  |  | ElectricTariff | lifecycle_export_benefit_after_tax |
-|  |  | ElectricTariff | lifecycle_export_benefit_after_tax_bau |
-|  |  | ElectricTariff | year_one_bill_before_tax |
-|  |  | ElectricTariff | year_one_bill_before_tax_bau |
-|  |  | ElectricTariff | year_one_export_benefit_before_tax |
-|  |  | ElectricTariff | year_one_export_benefit_before_tax_bau |
-|  |  | ElectricLoad | offgrid_load_met_pct |
-|  |  | ElectricLoad | offgrid_annual_oper_res_required_series_kwh |
-|  |  | ElectricLoad | offgrid_annual_oper_res_provided_series_kwh |
+| ElectricTariff | year_one_coincident_peak_cost_us_dollars | ElectricTariff | year_one_coincident_peak_cost_before_tax |
+| ElectricTariff | year_one_coincident_peak_cost_bau_us_dollars | ElectricTariff | year_one_coincident_peak_cost_before_tax_bau |
+| ElectricTariff | total_coincident_peak_cost_us_dollars | ElectricTariff | lifecycle_coincident_peak_cost_after_tax |
+| ElectricTariff | total_coincident_peak_cost_bau_us_dollars | ElectricTariff | lifecycle_coincident_peak_cost_after_tax_bau |
+| ElectricTariff | year_one_chp_standby_cost_us_dollars | ElectricTariff | year_one_chp_standby_cost_before_tax |
+| ElectricTariff | total_chp_standby_cost_us_dollars | ElectricTariff | lifecycle_chp_standby_cost_after_tax |
+|  | year_one_energy_cost_us_dollars | ElectricTariff | year_one_energy_cost_before_tax  |
+|  | year_one_demand_cost_us_dollars | ElectricTariff | year_one_demand_cost_before_tax  |
+|  | year_one_fixed_cost_us_dollars | ElectricTariff | year_one_fixed_cost_before_tax  |
+|  | year_one_min_charge_adder_us_dollars | ElectricTariff | year_one_min_charge_adder_before_tax  |
+|  | year_one_energy_cost_bau_us_dollars | ElectricTariff | year_one_energy_cost_before_tax_bau |
+|  | year_one_demand_cost_bau_us_dollars | ElectricTariff | year_one_demand_cost_before_tax_bau |
+|  | year_one_fixed_cost_bau_us_dollars | ElectricTariff | year_one_fixed_cost_before_tax_bau |
+|  | year_one_min_charge_adder_bau_us_dollars | ElectricTariff | year_one_min_charge_adder_before_tax_bau |
+|  | total_energy_cost_us_dollars | ElectricTariff | lifecycle_energy_cost_after_tax |
+|  | total_demand_cost_us_dollars | ElectricTariff | lifecycle_demand_cost_after_tax |
+|  | total_fixed_cost_us_dollars | ElectricTariff | lifecycle_fixed_cost_after_tax |
+|  | total_min_charge_adder_us_dollars | ElectricTariff | lifecycle_min_charge_adder_after_tax |
+|  | total_energy_cost_bau_us_dollars | ElectricTariff | lifecycle_energy_cost_after_tax_bau |
+|  | total_demand_cost_bau_us_dollars | ElectricTariff | lifecycle_demand_cost_after_tax_bau |
+|  | total_fixed_cost_bau_us_dollars | ElectricTariff | lifecycle_fixed_cost_after_tax_bau |
+|  | total_min_charge_adder_bau_us_dollars | ElectricTariff | lifecycle_min_charge_adder_after_tax_bau |
+|  | total_export_benefit_us_dollars | ElectricTariff | lifecycle_export_benefit_after_tax |
+|  | total_export_benefit_bau_us_dollars | ElectricTariff | lifecycle_export_benefit_after_tax_bau |
+|  | year_one_bill_us_dollars | ElectricTariff | year_one_bill_before_tax |
+|  | year_one_bill_bau_us_dollars | ElectricTariff | year_one_bill_before_tax_bau |
+|  | year_one_export_benefit_us_dollars | ElectricTariff | year_one_export_benefit_before_tax |
+| ElectricTariff | year_one_export_benefit_bau_us_dollars | ElectricTariff | year_one_export_benefit_before_tax_bau |
+| LoadProfile | load_met_pct | ElectricLoad | offgrid_load_met_pct |
+| LoadProfile | total_sr_required | ElectricLoad | offgrid_annual_oper_res_required_series_kwh |
+| LoadProfile | total_sr_provided | ElectricLoad | offgrid_annual_oper_res_provided_series_kwh |
 |  |  | ElectricLoad | offgrid_load_met_series_kw |
 |  |  | Financial | lifecycle_capital_costs_plus_om_after_tax  |
 |  |  | Financial | lifecycle_om_costs_before_tax_bau  |
