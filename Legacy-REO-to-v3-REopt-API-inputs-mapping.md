@@ -52,7 +52,7 @@ This page explains how REopt inputs have changed from legacy REO API to new v3 R
 |  |  | PV | operating_reserve_required_pct |
 |  |  | Generator | replacement_year |
 |  |  | Generator | replace_cost_per_kw |
-|  |  |  |  |
+|  |  | ElectricTariff | coincident_peak_load_active_time_steps |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
@@ -101,5 +101,25 @@ This section the transition of output JSON between legacy REO and v3 REopt API. 
 |  |  | ElectricTariff | year_one_bill_before_tax_bau |
 |  |  | ElectricTariff | year_one_export_benefit_before_tax |
 |  |  | ElectricTariff | year_one_export_benefit_before_tax_bau |
-|  |  | ElectricTariff |  |
-|  |  | ElectricTariff |  |
+|  |  | ElectricLoad | offgrid_load_met_pct |
+|  |  | ElectricLoad | offgrid_annual_oper_res_required_series_kwh |
+|  |  | ElectricLoad | offgrid_annual_oper_res_provided_series_kwh |
+|  |  | ElectricLoad | offgrid_load_met_series_kw |
+|  |  | Financial | lifecycle_capital_costs_plus_om_after_tax  |
+|  |  | Financial | lifecycle_om_costs_before_tax_bau  |
+|  |  | Financial | lifecycle_generation_tech_capital_costs  |
+|  |  | Financial | lifecycle_storage_capital_costs  |
+|  |  | Financial | lifecycle_om_costs_after_tax  |
+|  |  | Financial | lifecycle_fuel_costs_after_tax  |
+|  |  | Financial | lifecycle_chp_standby_cost_after_tax  |
+|  |  | Financial | lifecycle_elecbill_after_tax  |
+|  |  | Financial | lifecycle_production_incentive_after_tax  |
+|  |  | Financial | lifecycle_offgrid_other_annual_costs_after_tax  |
+|  |  | Financial | lifecycle_offgrid_other_capital_costs  |
+|  |  | Financial | lifecycle_outage_cost  |
+|  |  | Financial | lifecycle_MG_upgrade_and_fuel_cost  |
+|  |  | Financial | replacements_future_cost_after_tax  |
+|  |  | Financial | replacements_present_cost_after_tax  |
+|  |  | Financial | offgrid_microgrid_lcoe_dollars_per_kwh  |
+|  |  |  |  |
+
