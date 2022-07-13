@@ -121,5 +121,48 @@ This section the transition of output JSON between legacy REO and v3 REopt API. 
 | Financial | replacement_costs | Financial | replacements_future_cost_after_tax  |
 |  |  | Financial | replacements_present_cost_after_tax  |
 | Financial | microgrid_lcoe_us_dollars_per_kwh | Financial | offgrid_microgrid_lcoe_dollars_per_kwh  |
-|  |  |  |  |
+| | | Site | annual_renewable_electricity_kwh | 
+| | | Site | renewable_electricity_pct | 
+| | | Site | total_renewable_energy_pct | 
+| | | Site | year_one_emissions_tonnes_CO2 | 
+| | | Site | year_one_emissions_tonnes_NOx | 
+| | | Site | year_one_emissions_tonnes_SO2 | 
+| | | Site | year_one_emissions_tonnes_PM25 | 
+| | | Site | year_one_emissions_from_fuelburn_tonnes_CO2 | 
+| | | Site | year_one_emissions_from_fuelburn_tonnes_NOx | 
+| | | Site | year_one_emissions_from_fuelburn_tonnes_SO2 | 
+| | | Site | year_one_emissions_from_fuelburn_tonnes_PM25 | 
+| | | Site | lifecycle_emissions_climate_cost | 
+| | | Site | lifecycle_emissions_health_cost | 
+| | | Site | lifecycle_emissions_tonnes_CO2 | 
+| | | Site | lifecycle_emissions_tonnes_NOx | 
+| | | Site | lifecycle_emissions_tonnes_SO2 | 
+| | | Site | lifecycle_emissions_tonnes_PM25 | 
+| | | Site | lifecycle_emissions_from_fuelburn_tonnes_CO2 | 
+| | | Site | lifecycle_emissions_from_fuelburn_tonnes_NOx | 
+| | | Site | lifecycle_emissions_from_fuelburn_tonnes_SO2 | 
+| | | Site | lifecycle_emissions_from_fuelburn_tonnes_PM25 | 
+| | | Site | annual_renewable_electricity_kwh_bau | 
+| | | Site | renewable_electricity_pct_bau | 
+| | | Site | total_renewable_energy_pct_bau | 
+| | | Site | year_one_emissions_tonnes_CO2_bau | 
+| | | Site | year_one_emissions_tonnes_NOx_bau | 
+| | | Site | year_one_emissions_tonnes_SO2_bau | 
+| | | Site | year_one_emissions_tonnes_PM25_bau | 
+| | | Site | year_one_emissions_from_fuelburn_tonnes_CO2_bau | 
+| | | Site | year_one_emissions_from_fuelburn_tonnes_NOx_bau | 
+| | | Site | year_one_emissions_from_fuelburn_tonnes_SO2_bau | 
+| | | Site | year_one_emissions_from_fuelburn_tonnes_PM25_bau | 
+| | | Site | lifecycle_emissions_climate_cost_bau | 
+| | | Site | lifecycle_emissions_health_cost_bau | 
+| | | Site | lifecycle_emissions_tonnes_CO2_bau | 
+| | | Site | lifecycle_emissions_tonnes_NOx_bau | 
+| | | Site | lifecycle_emissions_tonnes_SO2_bau | 
+| | | Site | lifecycle_emissions_tonnes_PM25_bau | 
+| | | Site | lifecycle_emissions_from_fuelburn_tonnes_CO2_bau | 
+| | | Site | lifecycle_emissions_from_fuelburn_tonnes_NOx_bau | 
+| | | Site | lifecycle_emissions_from_fuelburn_tonnes_SO2_bau | 
+| | | Site | lifecycle_emissions_from_fuelburn_tonnes_PM25_bau | 
+| | | Site | lifecycle_emissions_reduction_CO2_pct | 
+
 
