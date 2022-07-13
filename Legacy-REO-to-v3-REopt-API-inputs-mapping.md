@@ -53,9 +53,14 @@ This page explains how REopt inputs have changed from legacy REO API to new v3 R
 | Generator | useful_life_years | Generator | replacement_year |
 |  |  | Generator | replace_cost_per_kw |
 | ElectricTariff | coincident_peak_load_active_timesteps | ElectricTariff | coincident_peak_load_active_time_steps |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Scenario | include_climate_in_objective | Settings | include_climate_in_objective |
+| Scenario | include_health_in_objective | Settings | include_health_in_objective |
+| Site | CO2_emissions_reduction_max_pct | Site | CO2_emissions_reduction_max_pct |
+| Site | CO2_emissions_reduction_min_pct | Site | CO2_emissions_reduction_min_pct |
+| Site | include_exported_elec_emissions_in_total | Site | include_exported_elec_emissions_in_total |
+| Site | include_exported_renewable_electricity_in_total | Site | include_exported_renewable_electricity_in_total |
+| Site | renewable_electricity_max_pct | Site | renewable_electricity_max_pct |
+| Site | renewable_electricity_min_pct | Site | renewable_electricity_min_pct |
 
 # Outputs
 
