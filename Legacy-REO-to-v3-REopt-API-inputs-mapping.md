@@ -79,47 +79,47 @@ This section the transition of output JSON between legacy REO and v3 REopt API. 
 | ElectricTariff | total_coincident_peak_cost_bau_us_dollars | ElectricTariff | lifecycle_coincident_peak_cost_after_tax_bau |
 | ElectricTariff | year_one_chp_standby_cost_us_dollars | ElectricTariff | year_one_chp_standby_cost_before_tax |
 | ElectricTariff | total_chp_standby_cost_us_dollars | ElectricTariff | lifecycle_chp_standby_cost_after_tax |
-|  | year_one_energy_cost_us_dollars | ElectricTariff | year_one_energy_cost_before_tax  |
-|  | year_one_demand_cost_us_dollars | ElectricTariff | year_one_demand_cost_before_tax  |
-|  | year_one_fixed_cost_us_dollars | ElectricTariff | year_one_fixed_cost_before_tax  |
-|  | year_one_min_charge_adder_us_dollars | ElectricTariff | year_one_min_charge_adder_before_tax  |
-|  | year_one_energy_cost_bau_us_dollars | ElectricTariff | year_one_energy_cost_before_tax_bau |
-|  | year_one_demand_cost_bau_us_dollars | ElectricTariff | year_one_demand_cost_before_tax_bau |
-|  | year_one_fixed_cost_bau_us_dollars | ElectricTariff | year_one_fixed_cost_before_tax_bau |
-|  | year_one_min_charge_adder_bau_us_dollars | ElectricTariff | year_one_min_charge_adder_before_tax_bau |
-|  | total_energy_cost_us_dollars | ElectricTariff | lifecycle_energy_cost_after_tax |
-|  | total_demand_cost_us_dollars | ElectricTariff | lifecycle_demand_cost_after_tax |
-|  | total_fixed_cost_us_dollars | ElectricTariff | lifecycle_fixed_cost_after_tax |
-|  | total_min_charge_adder_us_dollars | ElectricTariff | lifecycle_min_charge_adder_after_tax |
-|  | total_energy_cost_bau_us_dollars | ElectricTariff | lifecycle_energy_cost_after_tax_bau |
-|  | total_demand_cost_bau_us_dollars | ElectricTariff | lifecycle_demand_cost_after_tax_bau |
-|  | total_fixed_cost_bau_us_dollars | ElectricTariff | lifecycle_fixed_cost_after_tax_bau |
-|  | total_min_charge_adder_bau_us_dollars | ElectricTariff | lifecycle_min_charge_adder_after_tax_bau |
-|  | total_export_benefit_us_dollars | ElectricTariff | lifecycle_export_benefit_after_tax |
-|  | total_export_benefit_bau_us_dollars | ElectricTariff | lifecycle_export_benefit_after_tax_bau |
-|  | year_one_bill_us_dollars | ElectricTariff | year_one_bill_before_tax |
-|  | year_one_bill_bau_us_dollars | ElectricTariff | year_one_bill_before_tax_bau |
-|  | year_one_export_benefit_us_dollars | ElectricTariff | year_one_export_benefit_before_tax |
+| ElectricTariff | year_one_energy_cost_us_dollars | ElectricTariff | year_one_energy_cost_before_tax  |
+| ElectricTariff | year_one_demand_cost_us_dollars | ElectricTariff | year_one_demand_cost_before_tax  |
+| ElectricTariff | year_one_fixed_cost_us_dollars | ElectricTariff | year_one_fixed_cost_before_tax  |
+| ElectricTariff | year_one_min_charge_adder_us_dollars | ElectricTariff | year_one_min_charge_adder_before_tax  |
+| ElectricTariff | year_one_energy_cost_bau_us_dollars | ElectricTariff | year_one_energy_cost_before_tax_bau |
+| ElectricTariff | year_one_demand_cost_bau_us_dollars | ElectricTariff | year_one_demand_cost_before_tax_bau |
+| ElectricTariff | year_one_fixed_cost_bau_us_dollars | ElectricTariff | year_one_fixed_cost_before_tax_bau |
+| ElectricTariff | year_one_min_charge_adder_bau_us_dollars | ElectricTariff | year_one_min_charge_adder_before_tax_bau |
+| ElectricTariff | total_energy_cost_us_dollars | ElectricTariff | lifecycle_energy_cost_after_tax |
+| ElectricTariff | total_demand_cost_us_dollars | ElectricTariff | lifecycle_demand_cost_after_tax |
+| ElectricTariff | total_fixed_cost_us_dollars | ElectricTariff | lifecycle_fixed_cost_after_tax |
+| ElectricTariff | total_min_charge_adder_us_dollars | ElectricTariff | lifecycle_min_charge_adder_after_tax |
+| ElectricTariff | total_energy_cost_bau_us_dollars | ElectricTariff | lifecycle_energy_cost_after_tax_bau |
+| ElectricTariff | total_demand_cost_bau_us_dollars | ElectricTariff | lifecycle_demand_cost_after_tax_bau |
+| ElectricTariff | total_fixed_cost_bau_us_dollars | ElectricTariff | lifecycle_fixed_cost_after_tax_bau |
+| ElectricTariff | total_min_charge_adder_bau_us_dollars | ElectricTariff | lifecycle_min_charge_adder_after_tax_bau |
+| ElectricTariff | total_export_benefit_us_dollars | ElectricTariff | lifecycle_export_benefit_after_tax |
+| ElectricTariff | total_export_benefit_bau_us_dollars | ElectricTariff | lifecycle_export_benefit_after_tax_bau |
+| ElectricTariff | year_one_bill_us_dollars | ElectricTariff | year_one_bill_before_tax |
+| ElectricTariff | year_one_bill_bau_us_dollars | ElectricTariff | year_one_bill_before_tax_bau |
+| ElectricTariff | year_one_export_benefit_us_dollars | ElectricTariff | year_one_export_benefit_before_tax |
 | ElectricTariff | year_one_export_benefit_bau_us_dollars | ElectricTariff | year_one_export_benefit_before_tax_bau |
 | LoadProfile | load_met_pct | ElectricLoad | offgrid_load_met_pct |
 | LoadProfile | total_sr_required | ElectricLoad | offgrid_annual_oper_res_required_series_kwh |
 | LoadProfile | total_sr_provided | ElectricLoad | offgrid_annual_oper_res_provided_series_kwh |
-|  |  | ElectricLoad | offgrid_load_met_series_kw |
+| LoadProfile | load_met_pct | ElectricLoad | offgrid_load_met_series_kw |
 |  |  | Financial | lifecycle_capital_costs_plus_om_after_tax  |
-|  |  | Financial | lifecycle_om_costs_before_tax_bau  |
+| Financial | total_om_costs_bau_us_dollars | Financial | lifecycle_om_costs_before_tax_bau  |
 |  |  | Financial | lifecycle_generation_tech_capital_costs  |
 |  |  | Financial | lifecycle_storage_capital_costs  |
-|  |  | Financial | lifecycle_om_costs_after_tax  |
-|  |  | Financial | lifecycle_fuel_costs_after_tax  |
-|  |  | Financial | lifecycle_chp_standby_cost_after_tax  |
+| Financial | total_om_costs_us_dollars | Financial | lifecycle_om_costs_after_tax  |
+| FuelTariff | total_fuel_cost_us_dollars | Financial | lifecycle_fuel_costs_after_tax  |
+| ElectricTariff | total_chp_standby_cost_us_dollars | Financial | lifecycle_chp_standby_cost_after_tax  |
 |  |  | Financial | lifecycle_elecbill_after_tax  |
-|  |  | Financial | lifecycle_production_incentive_after_tax  |
+| Financial | total_production_incentive_after_tax | Financial | lifecycle_production_incentive_after_tax  |
 |  |  | Financial | lifecycle_offgrid_other_annual_costs_after_tax  |
 |  |  | Financial | lifecycle_offgrid_other_capital_costs  |
 |  |  | Financial | lifecycle_outage_cost  |
 |  |  | Financial | lifecycle_MG_upgrade_and_fuel_cost  |
-|  |  | Financial | replacements_future_cost_after_tax  |
+| Financial | replacement_costs | Financial | replacements_future_cost_after_tax  |
 |  |  | Financial | replacements_present_cost_after_tax  |
-|  |  | Financial | offgrid_microgrid_lcoe_dollars_per_kwh  |
+| Financial | microgrid_lcoe_us_dollars_per_kwh | Financial | offgrid_microgrid_lcoe_dollars_per_kwh  |
 |  |  |  |  |
 
