@@ -58,3 +58,28 @@ Jobs submitted to the _host/stable/job_ endpoint may also fail for various reaso
 - "REopt could not find an optimal solution for these inputs."
     - An 'infeasible' status is likely due to system size constraints that prevent the load from being met during a grid outage. Please adjust the selected technologies and size constraints and try again."
 - "Unexpected Error"
+- REopt errors/warnings caused during data preprocessing, optimization, or data postprocessing. Warnings and errors associated with these tasks will be returned to the users within the 'messages' section of the response under a 'errors' or 'warnings' attributes. Note that a successful optimal REopt run can be returned with 'warnings'.
+    - Each returned warning / error contains the file name and line number where the warning/error originated along with a message. These file names and line numbers correspond to code in REopt.jl Github [repo](https://github.com/NREL/REopt.jl).
+    - In case of an unhandled error, the error will be returned along with a stacktrace to provide more context around the error condition.
+```
+{
+    "inputs": {...},
+    "messages": {
+      "errors": {
+          "file name and line #": [
+              "Error text...."
+          ],
+          ...
+      }
+      "warnings": {
+          "file name and line #": [
+              "Warning text...."
+          ],
+          ...
+      }
+      ....
+    }
+    "outputs": {}
+    }
+}
+```
