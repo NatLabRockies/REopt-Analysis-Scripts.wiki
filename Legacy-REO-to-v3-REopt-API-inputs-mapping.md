@@ -3,7 +3,16 @@ This page explains how REopt inputs have changed from legacy REO API to new v3 R
 # Inputs
 | REO field parent | REO field name | JOB field parent | JOB field name |
 | ----------- | ----------- | ----------- | ----------- |
-Boiler | boiler_efficiency | ExistingBoiler | efficiency | 
+AbsorptionChiller | chiller_cop |  |  | 
+AbsorptionChiller | chiller_elec_cop |  |  | 
+AbsorptionChiller | installed_cost_us_dollars_per_ton |  |  | 
+AbsorptionChiller | macrs_bonus_pct |  |  | 
+AbsorptionChiller | macrs_option_years |  |  | 
+AbsorptionChiller | max_ton |  |  | 
+AbsorptionChiller | min_ton |  |  | 
+AbsorptionChiller | om_cost_us_dollars_per_ton |  |  | 
+Boiler | boiler_efficiency | ExistingBoiler | efficiency |
+Boiler | can_supply_steam_turbine |  |  | 
 Boiler | emissions_factor_lb_CO2_per_mmbtu | ExistingBoiler | emissions_factor_lb_CO2_per_mmbtu | 
 Boiler | emissions_factor_lb_NOx_per_mmbtu | ExistingBoiler | emissions_factor_lb_NOx_per_mmbtu | 
 Boiler | emissions_factor_lb_PM25_per_mmbtu | ExistingBoiler | emissions_factor_lb_PM25_per_mmbtu | 
@@ -16,6 +25,8 @@ ElectricTariff | blended_annual_demand_charges_us_dollars_per_kw | ElectricTarif
 ElectricTariff | blended_annual_rates_us_dollars_per_kwh | ElectricTariff | blended_annual_energy_rate | 
 ElectricTariff | blended_monthly_demand_charges_us_dollars_per_kw | ElectricTariff | monthly_demand_rates | 
 ElectricTariff | blended_monthly_rates_us_dollars_per_kwh | ElectricTariff | monthly_energy_rates | 
+ElectricTariff | chp_does_not_reduce_demand_charges | CHP | reduces_demand_charges | 
+ElectricTariff | chp_standby_rate_us_dollars_per_kw_per_month | CHP | standby_rate_per_kw_per_month | 
 ElectricTariff | coincident_peak_load_active_timesteps | ElectricTariff | coincident_peak_load_active_time_steps | 
 ElectricTariff | coincident_peak_load_charge_us_dollars_per_kw | ElectricTariff | coincident_peak_load_charge_per_kw | 
 ElectricTariff | emissions_factor_CO2_pct_decrease | ElectricUtility | emissions_factor_CO2_decrease_pct | 
@@ -33,6 +44,8 @@ ElectricTariff | urdb_label | ElectricTariff | urdb_label |
 ElectricTariff | urdb_rate_name | ElectricTariff | urdb_rate_name | 
 ElectricTariff | urdb_response | ElectricTariff | urdb_response | 
 ElectricTariff | urdb_utility_name | ElectricTariff | urdb_utility_name | 
+ElectricTariff | wholesale_rate_above_site_load_us_dollars_per_kwh |  |  | 
+ElectricTariff | wholesale_rate_us_dollars_per_kwh |  |  | 
 FuelTariff | existing_boiler_fuel_type | ExistingBoiler | fuel_type | 
 Generator | can_curtail | Generator | can_curtail | 
 Generator | can_export_beyond_site_load | Generator | can_export_beyond_nem_limit | 
@@ -199,66 +212,58 @@ Wind | utility_ibi_pct | Wind | utility_ibi_pct |
 Wind | utility_rebate_max_us_dollars | Wind | utility_rebate_max | 
 Wind | utility_rebate_us_dollars_per_kw | Wind | utility_rebate_per_kw | 
 Wind | wind_direction_degrees | Wind | wind_direction_degrees | 
-Wind | wind_meters_per_sec | Wind | wind_meters_per_sec | 
-AbsorptionChiller | chiller_cop |  |  | 
-AbsorptionChiller | chiller_elec_cop |  |  | 
-AbsorptionChiller | installed_cost_us_dollars_per_ton |  |  | 
-AbsorptionChiller | macrs_bonus_pct |  |  | 
-AbsorptionChiller | macrs_option_years |  |  | 
-AbsorptionChiller | max_ton |  |  | 
-AbsorptionChiller | min_ton |  |  | 
-AbsorptionChiller | om_cost_us_dollars_per_ton |  |  | 
-Boiler | can_supply_steam_turbine |  |  | 
-CHP | can_curtail |  |  | 
-CHP | can_export_beyond_site_load |  |  | 
-CHP | can_net_meter |  |  | 
-CHP | can_supply_steam_turbine |  |  | 
-CHP | can_wholesale |  |  | 
-CHP | chp_unavailability_periods |  |  | 
-CHP | cooling_thermal_factor |  |  | 
-CHP | derate_slope_pct_per_degF |  |  | 
-CHP | derate_start_temp_degF |  |  | 
-CHP | elec_effic_full_load |  |  | 
-CHP | elec_effic_half_load |  |  | 
-CHP | emissions_factor_lb_CO2_per_mmbtu |  |  | 
-CHP | emissions_factor_lb_NOx_per_mmbtu |  |  | 
-CHP | emissions_factor_lb_PM25_per_mmbtu |  |  | 
-CHP | emissions_factor_lb_SO2_per_mmbtu |  |  | 
-CHP | federal_itc_pct |  |  | 
-CHP | federal_rebate_us_dollars_per_kw |  |  | 
-CHP | installed_cost_us_dollars_per_kw |  |  | 
-CHP | macrs_bonus_pct |  |  | 
-CHP | macrs_itc_reduction |  |  | 
-CHP | macrs_option_years |  |  | 
-CHP | max_derate_factor |  |  | 
-CHP | max_kw |  |  | 
-CHP | min_allowable_kw |  |  | 
-CHP | min_kw |  |  | 
-CHP | min_turn_down_pct |  |  | 
-CHP | om_cost_us_dollars_per_hr_per_kw_rated |  |  | 
-CHP | om_cost_us_dollars_per_kw |  |  | 
-CHP | om_cost_us_dollars_per_kwh |  |  | 
-CHP | pbi_max_us_dollars |  |  | 
-CHP | pbi_system_max_kw |  |  | 
-CHP | pbi_us_dollars_per_kwh |  |  | 
-CHP | pbi_years |  |  | 
-CHP | prime_mover |  |  | 
-CHP | size_class |  |  | 
-CHP | state_ibi_max_us_dollars |  |  | 
-CHP | state_ibi_pct |  |  | 
-CHP | state_rebate_max_us_dollars |  |  | 
-CHP | state_rebate_us_dollars_per_kw |  |  | 
-CHP | supplementary_firing_capital_cost_per_kw |  |  | 
-CHP | supplementary_firing_efficiency |  |  | 
-CHP | supplementary_firing_max_steam_ratio |  |  | 
-CHP | tech_size_for_cost_curve |  |  | 
-CHP | thermal_effic_full_load |  |  | 
-CHP | thermal_effic_half_load |  |  | 
-CHP | use_default_derate |  |  | 
-CHP | utility_ibi_max_us_dollars |  |  | 
-CHP | utility_ibi_pct |  |  | 
-CHP | utility_rebate_max_us_dollars |  |  | 
-CHP | utility_rebate_us_dollars_per_kw |  |  | 
+Wind | wind_meters_per_sec | Wind | wind_meters_per_sec |  
+CHP | can_curtail | CHP | can_curtail | 
+CHP | can_export_beyond_site_load | CHP | can_export_beyond_nem_limit | 
+CHP | can_net_meter | CHP | can_net_meter | 
+CHP | can_supply_steam_turbine | CHP | can_supply_steam_turbine | 
+CHP | can_wholesale | CHP | can_wholesale | 
+CHP | chp_unavailability_periods | CHP | unavailability_periods | 
+CHP | cooling_thermal_factor | CHP | cooling_thermal_factor | 
+CHP | derate_slope_pct_per_degF | CHP |  | 
+CHP | derate_start_temp_degF | CHP |  | 
+CHP | elec_effic_full_load | CHP | electric_efficiency_full_load | 
+CHP | elec_effic_half_load | CHP | electric_efficiency_half_load  | 
+CHP | emissions_factor_lb_CO2_per_mmbtu | CHP |  | 
+CHP | emissions_factor_lb_NOx_per_mmbtu | CHP |  | 
+CHP | emissions_factor_lb_PM25_per_mmbtu | CHP |  | 
+CHP | emissions_factor_lb_SO2_per_mmbtu | CHP |  | 
+CHP | federal_itc_pct | CHP | federal_itc_fraction | 
+CHP | federal_rebate_us_dollars_per_kw | CHP | federal_rebate_per_kw | 
+CHP | (new in v3) | CHP | fuel_type |
+CHP | installed_cost_us_dollars_per_kw | CHP | installed_cost_per_kw | 
+CHP | macrs_bonus_pct | CHP | macrs_bonus_fraction | 
+CHP | macrs_itc_reduction | CHP | macrs_itc_reduction | 
+CHP | macrs_option_years | CHP | macrs_option_years | 
+CHP | max_derate_factor | CHP |  | 
+CHP | max_kw | CHP | max_kw | 
+CHP | min_allowable_kw | CHP | min_allowable_kw | 
+CHP | min_kw | CHP | min_kw | 
+CHP | min_turn_down_pct | CHP | min_turn_down_fraction | 
+CHP | om_cost_us_dollars_per_hr_per_kw_rated | CHP | om_cost_per_hr_per_kw_rated | 
+CHP | om_cost_us_dollars_per_kw | CHP | om_cost_per_kw | 
+CHP | om_cost_us_dollars_per_kwh | CHP | om_cost_per_kwh | 
+CHP | pbi_max_us_dollars | CHP | production_incentive_max_benefit | 
+CHP | pbi_system_max_kw | CHP | production_incentive_max_kw | 
+CHP | pbi_us_dollars_per_kwh | CHP | production_incentive_per_kwh | 
+CHP | pbi_years | CHP | production_incentive_years | 
+CHP | prime_mover | CHP | prime_mover | 
+CHP | size_class | CHP | size_class | 
+CHP | state_ibi_max_us_dollars | CHP | state_ibi_max | 
+CHP | state_ibi_pct | CHP | state_ibi_fraction | 
+CHP | state_rebate_max_us_dollars | CHP | state_rebate_max | 
+CHP | state_rebate_us_dollars_per_kw | CHP | state_rebate_per_kw | 
+CHP | supplementary_firing_capital_cost_per_kw | CHP | supplementary_firing_capital_cost_per_kw | 
+CHP | supplementary_firing_efficiency | CHP | supplementary_firing_efficiency | 
+CHP | supplementary_firing_max_steam_ratio | CHP | supplementary_firing_max_steam_ratio | 
+CHP | tech_size_for_cost_curve | CHP | tech_sizes_for_cost_curve | 
+CHP | thermal_effic_full_load | CHP | thermal_efficiency_full_load | 
+CHP | thermal_effic_half_load | CHP | thermal_efficiency_half_load | 
+CHP | use_default_derate | CHP |  | 
+CHP | utility_ibi_max_us_dollars | CHP | utility_ibi_max | 
+CHP | utility_ibi_pct | CHP | utility_ibi_fraction | 
+CHP | utility_rebate_max_us_dollars | CHP | utility_rebate_max | 
+CHP | utility_rebate_us_dollars_per_kw | CHP | utility_rebate_per_kw | 
 ColdTES | chilled_supply_water_temp_degF |  |  | 
 ColdTES | installed_cost_us_dollars_per_gal |  |  | 
 ColdTES | internal_efficiency_pct |  |  | 
@@ -272,10 +277,6 @@ ColdTES | soc_min_pct |  |  |
 ColdTES | thermal_decay_rate_fraction |  |  | 
 ColdTES | warmed_return_water_temp_degF |  |  | 
 ElectricChiller | max_thermal_factor_on_peak_load |  |  | 
-ElectricTariff | chp_does_not_reduce_demand_charges |  |  | 
-ElectricTariff | chp_standby_rate_us_dollars_per_kw_per_month |  |  | 
-ElectricTariff | wholesale_rate_above_site_load_us_dollars_per_kwh |  |  | 
-ElectricTariff | wholesale_rate_us_dollars_per_kwh |  |  | 
 Financial | analysis_years |  |  | 
 Financial | boiler_fuel_escalation_pct |  |  | 
 Financial | chp_fuel_escalation_pct |  |  | 
