@@ -300,11 +300,7 @@ Wind | utility_ibi_pct | Wind | utility_ibi_pct |
 Wind | utility_rebate_max_us_dollars | Wind | utility_rebate_max | 
 Wind | utility_rebate_us_dollars_per_kw | Wind | utility_rebate_per_kw | 
 Wind | wind_direction_degrees | Wind | wind_direction_degrees | 
-Wind | wind_meters_per_sec | Wind | wind_meters_per_sec |  
-
- 
- 
- 
+Wind | wind_meters_per_sec | Wind | wind_meters_per_sec | 
 FuelTariff | boiler_fuel_blended_annual_rates_us_dollars_per_mmbtu |  |  | 
 FuelTariff | boiler_fuel_blended_monthly_rates_us_dollars_per_mmbtu |  |  | 
 FuelTariff | boiler_fuel_percent_RE |  |  | 
