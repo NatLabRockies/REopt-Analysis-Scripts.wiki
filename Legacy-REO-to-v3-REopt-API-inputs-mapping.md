@@ -20,7 +20,8 @@ Boiler | emissions_factor_lb_SO2_per_mmbtu | ExistingBoiler | emissions_factor_l
 Boiler | existing_boiler_production_type_steam_or_hw | ExistingBoiler | production_type | 
 Boiler | max_thermal_factor_on_peak_load | ExistingBoiler | max_thermal_factor_on_peak_load | 
 CHP | can_curtail | CHP | can_curtail | 
-CHP | can_export_beyond_site_load | CHP | can_export_beyond_nem_limit | 
+CHP | can_export_beyond_site_load | CHP |  | 
+CHP | can_export_beyond_site_load | CHP | can_export_beyond_nem_limit |
 CHP | can_net_meter | CHP | can_net_meter | 
 CHP | can_supply_steam_turbine | CHP | can_supply_steam_turbine | 
 CHP | can_wholesale | CHP | can_wholesale | 
@@ -34,8 +35,6 @@ CHP | emissions_factor_lb_PM25_per_mmbtu | CHP | emissions_factor_lb_PM25_per_mm
 CHP | emissions_factor_lb_SO2_per_mmbtu | CHP | emissions_factor_lb_SO2_per_mmbtu | 
 CHP | federal_itc_pct | CHP | federal_itc_fraction | 
 CHP | federal_rebate_us_dollars_per_kw | CHP | federal_rebate_per_kw | 
-CHP | (new in v3) | CHP | fuel_renewable_energy_fraction |
-CHP | (new in v3) | CHP | fuel_type |
 CHP | installed_cost_us_dollars_per_kw | CHP | installed_cost_per_kw | 
 CHP | macrs_bonus_pct | CHP | macrs_bonus_fraction | 
 CHP | macrs_itc_reduction | CHP | macrs_itc_reduction | 
@@ -134,7 +133,18 @@ Financial | so2_cost_us_dollars_per_tonne_grid |  |  |
 Financial | so2_cost_us_dollars_per_tonne_onsite_fuelburn |  |  | 
 Financial | third_party_ownership |  |  | 
 Financial | value_of_lost_load_us_dollars_per_kwh |  |  |
+FuelTariff | boiler_fuel_blended_annual_rates_us_dollars_per_mmbtu |  |  | 
+FuelTariff | boiler_fuel_blended_monthly_rates_us_dollars_per_mmbtu |  |  | 
+FuelTariff | boiler_fuel_percent_RE |  |  | 
+FuelTariff | chp_fuel_blended_annual_rates_us_dollars_per_mmbtu |  |  | 
+FuelTariff | chp_fuel_blended_monthly_rates_us_dollars_per_mmbtu |  |  | 
+FuelTariff | chp_fuel_percent_RE | CHP | fuel_renewable_energy_fraction | 
+FuelTariff | chp_fuel_type | CHP | fuel_type | 
 FuelTariff | existing_boiler_fuel_type | ExistingBoiler | fuel_type | 
+FuelTariff | newboiler_fuel_blended_annual_rates_us_dollars_per_mmbtu |  |  | 
+FuelTariff | newboiler_fuel_blended_monthly_rates_us_dollars_per_mmbtu |  |  | 
+FuelTariff | newboiler_fuel_percent_RE |  |  | 
+FuelTariff | newboiler_fuel_type |  |  |
 Generator | can_curtail | Generator | can_curtail | 
 Generator | can_export_beyond_site_load | Generator | can_export_beyond_nem_limit | 
 Generator | can_net_meter | Generator | can_net_meter | 
@@ -145,35 +155,76 @@ Generator | emissions_factor_lb_NOx_per_gal | Generator | emissions_factor_lb_NO
 Generator | emissions_factor_lb_PM25_per_gal | Generator | emissions_factor_lb_PM25_per_gal | 
 Generator | emissions_factor_lb_SO2_per_gal | Generator | emissions_factor_lb_SO2_per_gal | 
 Generator | existing_kw | Generator | existing_kw | 
-Generator | federal_itc_pct | Generator | federal_itc_pct | 
+Generator | federal_itc_pct | Generator | federal_itc_fraction | 
 Generator | federal_rebate_us_dollars_per_kw | Generator | federal_rebate_per_kw | 
 Generator | fuel_avail_gal | Generator | fuel_avail_gal | 
 Generator | fuel_intercept_gal_per_hr | Generator | fuel_intercept_gal_per_hr | 
 Generator | fuel_slope_gal_per_kwh | Generator | fuel_slope_gal_per_kwh | 
-Generator | generator_fuel_percent_RE | Generator | fuel_renewable_energy_pct | 
-Generator | generator_only_runs_during_grid_outage | Generator | only_runs_during_grid_outage | 
+Generator | generator_fuel_percent_RE | Generator | fuel_renewable_energy_fraction | 
+Generator | generator_only_runs_during_grid_outage | Generator | only_runs_during_grid_outage |
+Generator | generator_sells_energy_back_to_grid |  |  |
+|  |  | Generator | sells_energy_back_to_grid |  
 Generator | installed_cost_us_dollars_per_kw | Generator | installed_cost_per_kw | 
-Generator | macrs_bonus_pct | Generator | macrs_bonus_pct | 
+Generator | macrs_bonus_pct | Generator | macrs_bonus_fraction | 
 Generator | macrs_itc_reduction | Generator | macrs_itc_reduction | 
 Generator | macrs_option_years | Generator | macrs_option_years | 
 Generator | max_kw | Generator | max_kw | 
 Generator | min_kw | Generator | min_kw | 
-Generator | min_turn_down_pct | Generator | min_turn_down_pct | 
+Generator | min_turn_down_pct | Generator | min_turn_down_fraction | 
 Generator | om_cost_us_dollars_per_kw | Generator | om_cost_per_kw | 
 Generator | om_cost_us_dollars_per_kwh | Generator | om_cost_per_kwh | 
 Generator | pbi_max_us_dollars | Generator | production_incentive_max_benefit | 
 Generator | pbi_system_max_kw | Generator | production_incentive_max_kw | 
 Generator | pbi_us_dollars_per_kwh | Generator | production_incentive_per_kwh | 
 Generator | pbi_years | Generator | production_incentive_years | 
+Generator |  | Generator | replace_cost_per_kw |
 Generator | state_ibi_max_us_dollars | Generator | state_ibi_max | 
-Generator | state_ibi_pct | Generator | state_ibi_pct | 
+Generator | state_ibi_pct | Generator | state_ibi_fraction | 
 Generator | state_rebate_max_us_dollars | Generator | state_rebate_max | 
 Generator | state_rebate_us_dollars_per_kw | Generator | state_rebate_per_kw | 
 Generator | useful_life_years | Generator | replacement_year | 
 Generator | utility_ibi_max_us_dollars | Generator | utility_ibi_max | 
-Generator | utility_ibi_pct | Generator | utility_ibi_pct | 
+Generator | utility_ibi_pct | Generator | utility_ibi_fraction | 
 Generator | utility_rebate_max_us_dollars | Generator | utility_rebate_max | 
 Generator | utility_rebate_us_dollars_per_kw | Generator | utility_rebate_per_kw | 
+GHP | building_sqft |  |  | 
+GHP | can_serve_dhw |  |  | 
+GHP | cooling_efficiency_thermal_factor |  |  | 
+GHP | federal_itc_pct |  |  | 
+GHP | federal_rebate_us_dollars_per_ton |  |  | 
+GHP | ghpghx_inputs |  |  | 
+GHP | ghpghx_response_uuids |  |  | 
+GHP | ghpghx_responses |  |  | 
+GHP | heatpump_capacity_sizing_factor_on_peak_load |  |  | 
+GHP | installed_cost_building_hydronic_loop_us_dollars_per_sqft |  |  | 
+GHP | installed_cost_ghx_us_dollars_per_ft |  |  | 
+GHP | installed_cost_heatpump_us_dollars_per_ton |  |  | 
+GHP | macrs_bonus_pct |  |  | 
+GHP | macrs_itc_reduction |  |  | 
+GHP | macrs_option_years |  |  | 
+GHP | om_cost_us_dollars_per_sqft_year |  |  | 
+GHP | require_ghp_purchase |  |  | 
+GHP | space_heating_efficiency_thermal_factor |  |  | 
+GHP | state_ibi_max_us_dollars |  |  | 
+GHP | state_ibi_pct |  |  | 
+GHP | state_rebate_max_us_dollars |  |  | 
+GHP | state_rebate_us_dollars_per_ton |  |  | 
+GHP | utility_ibi_max_us_dollars |  |  | 
+GHP | utility_ibi_pct |  |  | 
+GHP | utility_rebate_max_us_dollars |  |  | 
+GHP | utility_rebate_us_dollars_per_ton |  |  |
+HotTES | cooled_return_water_temp_degF |  |  | 
+HotTES | hot_supply_water_temp_degF |  |  | 
+HotTES | installed_cost_us_dollars_per_gal |  |  | 
+HotTES | internal_efficiency_pct |  |  | 
+HotTES | macrs_bonus_pct |  |  | 
+HotTES | macrs_option_years |  |  | 
+HotTES | max_gal |  |  | 
+HotTES | min_gal |  |  | 
+HotTES | om_cost_us_dollars_per_gal |  |  | 
+HotTES | soc_init_pct |  |  | 
+HotTES | soc_min_pct |  |  | 
+HotTES | thermal_decay_rate_fraction |  |  |
 LoadProfile | annual_kwh | ElectricLoad | annual_kwh | 
 LoadProfile | critical_load_pct | ElectricLoad | critical_load_pct | 
 LoadProfile | critical_loads_kw | ElectricLoad | critical_loads_kw | 
@@ -183,15 +234,21 @@ LoadProfile | loads_kw | ElectricLoad | loads_kw |
 LoadProfile | loads_kw_is_net | ElectricLoad | loads_kw_is_net | 
 LoadProfile | min_load_met_pct | ElectricLoad | min_load_met_annual_pct | 
 LoadProfile | monthly_totals_kwh | ElectricLoad | monthly_totals_kwh | 
+LoadProfile | outage_end_hour |  |  | 
+LoadProfile | outage_is_major_event |  |  | 
+LoadProfile | outage_start_hour |  |  |
 LoadProfile | outage_end_time_step | ElectricUtility | outage_end_time_step | 
 LoadProfile | outage_start_time_step | ElectricUtility | outage_start_time_step | 
 LoadProfile | percent_share | ElectricLoad | blended_doe_reference_percents | 
+LoadProfile | sr_required_pct |  |  |
 LoadProfile | year | ElectricLoad | year | 
+LoadProfileBoilerFuel | addressable_load_fraction |  |  | 
 LoadProfileBoilerFuel | annual_mmbtu | SpaceHeatingLoad | annual_mmbtu | 
 LoadProfileBoilerFuel | doe_reference_name | SpaceHeatingLoad | doe_reference_name | 
 LoadProfileBoilerFuel | loads_mmbtu_per_hour | SpaceHeatingLoad | fuel_loads_mmbtu_per_hour | 
 LoadProfileBoilerFuel | monthly_mmbtu | SpaceHeatingLoad | monthly_mmbtu | 
 LoadProfileBoilerFuel | percent_share | SpaceHeatingLoad | blended_doe_reference_percents | 
+LoadProfileBoilerFuel | space_heating_fraction_of_heating_load |  |  |
 PV | array_type | PV | array_type | 
 PV | azimuth | PV | azimuth | 
 PV | can_curtail | PV | can_curtail | 
@@ -199,7 +256,7 @@ PV | can_export_beyond_site_load | PV | can_export_beyond_nem_limit |
 PV | can_net_meter | PV | can_net_meter | 
 PV | can_wholesale | PV | can_wholesale | 
 PV | dc_ac_ratio | PV | dc_ac_ratio | 
-PV | degradation_pct | PV | degradation_pct | 
+PV | degradation_pct | PV | degradation_fraction | 
 PV | existing_kw | PV | existing_kw | 
 PV | federal_itc_pct | PV | federal_itc_pct | 
 PV | federal_rebate_us_dollars_per_kw | PV | federal_rebate_per_kw | 
@@ -208,13 +265,14 @@ PV | installed_cost_us_dollars_per_kw | PV | installed_cost_per_kw |
 PV | inv_eff | PV | inv_eff | 
 PV | location | PV | location | 
 PV | losses | PV | losses | 
-PV | macrs_bonus_pct | PV | macrs_bonus_pct | 
+PV | macrs_bonus_pct | PV | macrs_bonus_fraction | 
 PV | macrs_itc_reduction | PV | macrs_itc_reduction | 
 PV | macrs_option_years | PV | macrs_option_years | 
 PV | max_kw | PV | max_kw | 
 PV | min_kw | PV | min_kw | 
 PV | module_type | PV | module_type | 
 PV | om_cost_us_dollars_per_kw | PV | om_cost_per_kw | 
+PV | (new in v3) | PV | operating_reserve_required_fraction |
 PV | pbi_max_us_dollars | PV | production_incentive_max_benefit | 
 PV | pbi_system_max_kw | PV | production_incentive_max_kw | 
 PV | pbi_us_dollars_per_kwh | PV | production_incentive_per_kwh | 
@@ -222,13 +280,14 @@ PV | pbi_years | PV | production_incentive_years |
 PV | prod_factor_series_kw | PV | prod_factor_series | 
 PV | pv_name | PV | name | 
 PV | radius | PV | radius | 
+PV | sr_required_pct |  |  |
 PV | state_ibi_max_us_dollars | PV | state_ibi_max | 
-PV | state_ibi_pct | PV | state_ibi_pct | 
+PV | state_ibi_pct | PV | state_ibi_fraction | 
 PV | state_rebate_max_us_dollars | PV | state_rebate_max | 
 PV | state_rebate_us_dollars_per_kw | PV | state_rebate_per_kw | 
 PV | tilt | PV | tilt | 
 PV | utility_ibi_max_us_dollars | PV | utility_ibi_max | 
-PV | utility_ibi_pct | PV | utility_ibi_pct | 
+PV | utility_ibi_pct | PV | utility_ibi_fraction | 
 PV | utility_rebate_max_us_dollars | PV | utility_rebate_max | 
 PV | utility_rebate_us_dollars_per_kw | PV | utility_rebate_per_kw | 
 Scenario | add_soc_incentive | Settings | add_soc_incentive | 
@@ -301,62 +360,10 @@ Wind | utility_rebate_max_us_dollars | Wind | utility_rebate_max |
 Wind | utility_rebate_us_dollars_per_kw | Wind | utility_rebate_per_kw | 
 Wind | wind_direction_degrees | Wind | wind_direction_degrees | 
 Wind | wind_meters_per_sec | Wind | wind_meters_per_sec | 
-FuelTariff | boiler_fuel_blended_annual_rates_us_dollars_per_mmbtu |  |  | 
-FuelTariff | boiler_fuel_blended_monthly_rates_us_dollars_per_mmbtu |  |  | 
-FuelTariff | boiler_fuel_percent_RE |  |  | 
-FuelTariff | chp_fuel_blended_annual_rates_us_dollars_per_mmbtu |  |  | 
-FuelTariff | chp_fuel_blended_monthly_rates_us_dollars_per_mmbtu |  |  | 
-FuelTariff | chp_fuel_percent_RE |  |  | 
-FuelTariff | chp_fuel_type |  |  | 
-FuelTariff | newboiler_fuel_blended_annual_rates_us_dollars_per_mmbtu |  |  | 
-FuelTariff | newboiler_fuel_blended_monthly_rates_us_dollars_per_mmbtu |  |  | 
-FuelTariff | newboiler_fuel_percent_RE |  |  | 
-FuelTariff | newboiler_fuel_type |  |  | 
-Generator | generator_sells_energy_back_to_grid |  |  | 
-GHP | building_sqft |  |  | 
-GHP | can_serve_dhw |  |  | 
-GHP | cooling_efficiency_thermal_factor |  |  | 
-GHP | federal_itc_pct |  |  | 
-GHP | federal_rebate_us_dollars_per_ton |  |  | 
-GHP | ghpghx_inputs |  |  | 
-GHP | ghpghx_response_uuids |  |  | 
-GHP | ghpghx_responses |  |  | 
-GHP | heatpump_capacity_sizing_factor_on_peak_load |  |  | 
-GHP | installed_cost_building_hydronic_loop_us_dollars_per_sqft |  |  | 
-GHP | installed_cost_ghx_us_dollars_per_ft |  |  | 
-GHP | installed_cost_heatpump_us_dollars_per_ton |  |  | 
-GHP | macrs_bonus_pct |  |  | 
-GHP | macrs_itc_reduction |  |  | 
-GHP | macrs_option_years |  |  | 
-GHP | om_cost_us_dollars_per_sqft_year |  |  | 
-GHP | require_ghp_purchase |  |  | 
-GHP | space_heating_efficiency_thermal_factor |  |  | 
-GHP | state_ibi_max_us_dollars |  |  | 
-GHP | state_ibi_pct |  |  | 
-GHP | state_rebate_max_us_dollars |  |  | 
-GHP | state_rebate_us_dollars_per_ton |  |  | 
-GHP | utility_ibi_max_us_dollars |  |  | 
-GHP | utility_ibi_pct |  |  | 
-GHP | utility_rebate_max_us_dollars |  |  | 
-GHP | utility_rebate_us_dollars_per_ton |  |  | 
-HotTES | cooled_return_water_temp_degF |  |  | 
-HotTES | hot_supply_water_temp_degF |  |  | 
-HotTES | installed_cost_us_dollars_per_gal |  |  | 
-HotTES | internal_efficiency_pct |  |  | 
-HotTES | macrs_bonus_pct |  |  | 
-HotTES | macrs_option_years |  |  | 
-HotTES | max_gal |  |  | 
-HotTES | min_gal |  |  | 
-HotTES | om_cost_us_dollars_per_gal |  |  | 
-HotTES | soc_init_pct |  |  | 
-HotTES | soc_min_pct |  |  | 
-HotTES | thermal_decay_rate_fraction |  |  | 
-LoadProfile | outage_end_hour |  |  | 
-LoadProfile | outage_is_major_event |  |  | 
-LoadProfile | outage_start_hour |  |  | 
-LoadProfile | sr_required_pct |  |  | 
-LoadProfileBoilerFuel | addressable_load_fraction |  |  | 
-LoadProfileBoilerFuel | space_heating_fraction_of_heating_load |  |  | 
+ 
+ 
+ 
+ 
 LoadProfileChillerThermal | annual_fraction |  |  | 
 LoadProfileChillerThermal | annual_tonhour |  |  | 
 LoadProfileChillerThermal | chiller_cop |  |  | 
@@ -378,8 +385,7 @@ NewBoiler | macrs_option_years |  |  |
 NewBoiler | max_mmbtu_per_hr |  |  | 
 NewBoiler | min_mmbtu_per_hr |  |  | 
 NewBoiler | om_cost_us_dollars_per_mmbtu |  |  | 
-NewBoiler | om_cost_us_dollars_per_mmbtu_per_hr |  |  | 
-PV | sr_required_pct |  |  | 
+NewBoiler | om_cost_us_dollars_per_mmbtu_per_hr |  |  |  
 Scenario | optimality_tolerance_bau |  |  | 
 Scenario | optimality_tolerance_techs |  |  | 
 Scenario | user_uuid |  |  | 
@@ -416,6 +422,8 @@ Wind | macrs_itc_reduction |  |  |
 Wind | macrs_option_years |  |  | 
 Wind | max_kw |  |  | 
 Wind | min_kw |  |  | 
+|  |  | Wind | can_export_beyond_nem_limit |
+|  |  | Wind | operating_reserve_required_pct |
  |  |  | DomesticHotWaterLoad | annual_mmbtu | 
  |  |  | DomesticHotWaterLoad | blended_doe_reference_names | 
  |  |  | DomesticHotWaterLoad | blended_doe_reference_percents | 
@@ -427,14 +435,11 @@ Wind | min_kw |  |  |
  |  |  | ElectricTariff | export_rate_beyond_net_metering_limit | 
  |  |  | ElectricTariff | wholesale_rate | 
  |  |  | ElectricUtility | emissions_region | 
- |  |  | ExistingBoiler | fuel_cost_per_mmbtu | 
- |  |  | Generator | replace_cost_per_kw | 
- |  |  | PV | operating_reserve_required_pct | 
+ |  |  | ExistingBoiler | fuel_cost_per_mmbtu |   
  |  |  | Settings | optimality_tolerance | 
  |  |  | Settings | run_bau | 
  |  |  | SpaceHeatingLoad | blended_doe_reference_names | 
- |  |  | Wind | can_export_beyond_nem_limit |
- |  |  | Wind | operating_reserve_required_pct | 
+ 
 
 
 
