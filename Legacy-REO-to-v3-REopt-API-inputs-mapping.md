@@ -1,9 +1,11 @@
 This page explains how REopt inputs have changed from legacy REO API to new v3 REopt API. The inputs section details how the inputs processing has changed between legacy REO and v3 REopt API. Users who want to use v3 REopt API will have to set up their input JSON scenarios per the "JOB field parent" and "JOB field name" columns. For example `LoadProfileBoilerFuel` -> `doe_reference_name` field in REO app has moved to `SpaceHeatingLoad` key in the JOB app.
 
+
+
 # Inputs
 | REO field parent | REO field name | JOB field parent | JOB field name |
 | ----------- | ----------- | ----------- | ----------- |
-AbsorptionChiller | chiller_cop |  |  | 
+AbsorptionChiller | chiller_cop | test |  | 
 AbsorptionChiller | chiller_elec_cop |  |  | 
 AbsorptionChiller | installed_cost_us_dollars_per_ton |  |  | 
 AbsorptionChiller | macrs_bonus_pct |  |  | 
