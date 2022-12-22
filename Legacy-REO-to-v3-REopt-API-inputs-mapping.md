@@ -249,6 +249,28 @@ LoadProfileBoilerFuel | loads_mmbtu_per_hour | SpaceHeatingLoad | fuel_loads_mmb
 LoadProfileBoilerFuel | monthly_mmbtu | SpaceHeatingLoad | monthly_mmbtu | 
 LoadProfileBoilerFuel | percent_share | SpaceHeatingLoad | blended_doe_reference_percents | 
 LoadProfileBoilerFuel | space_heating_fraction_of_heating_load |  |  |
+LoadProfileChillerThermal | annual_fraction |  |  | 
+LoadProfileChillerThermal | annual_tonhour |  |  | 
+LoadProfileChillerThermal | chiller_cop |  |  | 
+LoadProfileChillerThermal | doe_reference_name |  |  | 
+LoadProfileChillerThermal | loads_fraction |  |  | 
+LoadProfileChillerThermal | loads_ton |  |  | 
+LoadProfileChillerThermal | monthly_fraction |  |  | 
+LoadProfileChillerThermal | monthly_tonhour |  |  | 
+LoadProfileChillerThermal | percent_share |  |  |
+NewBoiler | boiler_efficiency |  |  | 
+NewBoiler | can_supply_steam_turbine |  |  | 
+NewBoiler | emissions_factor_lb_CO2_per_mmbtu |  |  | 
+NewBoiler | emissions_factor_lb_NOx_per_mmbtu |  |  | 
+NewBoiler | emissions_factor_lb_PM25_per_mmbtu |  |  | 
+NewBoiler | emissions_factor_lb_SO2_per_mmbtu |  |  | 
+NewBoiler | installed_cost_us_dollars_per_mmbtu_per_hr |  |  | 
+NewBoiler | macrs_bonus_pct |  |  | 
+NewBoiler | macrs_option_years |  |  | 
+NewBoiler | max_mmbtu_per_hr |  |  | 
+NewBoiler | min_mmbtu_per_hr |  |  | 
+NewBoiler | om_cost_us_dollars_per_mmbtu |  |  | 
+NewBoiler | om_cost_us_dollars_per_mmbtu_per_hr |  |  |
 PV | array_type | PV | array_type | 
 PV | azimuth | PV | azimuth | 
 PV | can_curtail | PV | can_curtail | 
@@ -295,19 +317,48 @@ Scenario | description | Meta | description |
 Scenario | include_climate_in_objective | Settings | include_climate_in_objective | 
 Scenario | include_health_in_objective | Settings | include_health_in_objective | 
 Scenario | off_grid_flag | Settings | off_grid_flag | 
+Scenario | optimality_tolerance_bau |  |  | 
+Scenario | optimality_tolerance_techs |  |  |
 Scenario | time_steps_per_hour | Settings | time_steps_per_hour | 
-Scenario | timeout_seconds | Settings | timeout_seconds | 
+Scenario | timeout_seconds | Settings | timeout_seconds |
+Scenario | user_uuid |  |  | 
+Scenario | webtool_uuid |  |  |
 Site | address | Meta | address | 
 Site | co2_emissions_reduction_max_pct | Site | CO2_emissions_reduction_max_pct | 
 Site | co2_emissions_reduction_min_pct | Site | CO2_emissions_reduction_min_pct | 
+Site | elevation_ft |  |  | 
 Site | include_exported_elec_emissions_in_total | Site | include_exported_elec_emissions_in_total | 
 Site | include_exported_renewable_electricity_in_total | Site | include_exported_renewable_electricity_in_total | 
 Site | land_acres | Site | land_acres | 
 Site | latitude | Site | latitude | 
 Site | longitude | Site | longitude | 
+Site | outdoor_air_temp_degF |  |  |
 Site | renewable_electricity_max_pct | Site | renewable_electricity_max_pct | 
 Site | renewable_electricity_min_pct | Site | renewable_electricity_min_pct | 
 Site | roof_squarefeet | Site | roof_squarefeet | 
+SteamTurbine | can_curtail |  |  | 
+SteamTurbine | can_export_beyond_site_load |  |  | 
+SteamTurbine | can_net_meter |  |  | 
+SteamTurbine | can_wholesale |  |  | 
+SteamTurbine | electric_produced_to_thermal_consumed_ratio |  |  | 
+SteamTurbine | gearbox_generator_efficiency |  |  | 
+SteamTurbine | inlet_steam_pressure_psig |  |  | 
+SteamTurbine | inlet_steam_superheat_degF |  |  | 
+SteamTurbine | inlet_steam_temperature_degF |  |  | 
+SteamTurbine | installed_cost_us_dollars_per_kw |  |  | 
+SteamTurbine | is_condensing |  |  | 
+SteamTurbine | isentropic_efficiency |  |  | 
+SteamTurbine | macrs_bonus_pct |  |  | 
+SteamTurbine | macrs_option_years |  |  | 
+SteamTurbine | max_kw |  |  | 
+SteamTurbine | min_kw |  |  | 
+SteamTurbine | net_to_gross_electric_ratio |  |  | 
+SteamTurbine | om_cost_us_dollars_per_kw |  |  | 
+SteamTurbine | om_cost_us_dollars_per_kwh |  |  | 
+SteamTurbine | outlet_steam_min_vapor_fraction |  |  | 
+SteamTurbine | outlet_steam_pressure_psig |  |  | 
+SteamTurbine | size_class |  |  | 
+SteamTurbine | thermal_produced_to_thermal_consumed_ratio |  |  |
 Storage | battery_replacement_year | ElectricStorage | battery_replacement_year | 
 Storage | canGridCharge | ElectricStorage | can_grid_charge | 
 Storage | installed_cost_us_dollars_per_kw | ElectricStorage | installed_cost_per_kw | 
@@ -331,6 +382,7 @@ Storage | total_itc_pct | ElectricStorage | total_itc_pct |
 Storage | total_rebate_us_dollars_per_kw | ElectricStorage | total_rebate_per_kw | 
 Storage | total_rebate_us_dollars_per_kwh | ElectricStorage | total_rebate_per_kwh | 
 Wind | can_curtail | Wind | can_curtail | 
+Wind | can_export_beyond_site_load |  |  |
 Wind | can_net_meter | Wind | can_net_meter | 
 Wind | can_wholesale | Wind | can_wholesale | 
 Wind | federal_itc_pct | Wind | federal_itc_pct | 
@@ -341,6 +393,12 @@ Wind | federal_rebate_us_dollars_per_kw | Wind | macrs_itc_reduction |
 Wind | federal_rebate_us_dollars_per_kw | Wind | macrs_option_years | 
 Wind | federal_rebate_us_dollars_per_kw | Wind | max_kw | 
 Wind | federal_rebate_us_dollars_per_kw | Wind | min_kw | 
+Wind | installed_cost_us_dollars_per_kw |  |  |
+Wind | macrs_bonus_pct |  |  | 
+Wind | macrs_itc_reduction |  |  | 
+Wind | macrs_option_years |  |  | 
+Wind | max_kw |  |  | 
+Wind | min_kw |  |  |
 Wind | om_cost_us_dollars_per_kw | Wind | om_cost_per_kw | 
 Wind | pbi_max_us_dollars | Wind | production_incentive_max_benefit | 
 Wind | pbi_system_max_kw | Wind | production_incentive_max_kw | 
@@ -360,68 +418,6 @@ Wind | utility_rebate_max_us_dollars | Wind | utility_rebate_max |
 Wind | utility_rebate_us_dollars_per_kw | Wind | utility_rebate_per_kw | 
 Wind | wind_direction_degrees | Wind | wind_direction_degrees | 
 Wind | wind_meters_per_sec | Wind | wind_meters_per_sec | 
- 
- 
- 
- 
-LoadProfileChillerThermal | annual_fraction |  |  | 
-LoadProfileChillerThermal | annual_tonhour |  |  | 
-LoadProfileChillerThermal | chiller_cop |  |  | 
-LoadProfileChillerThermal | doe_reference_name |  |  | 
-LoadProfileChillerThermal | loads_fraction |  |  | 
-LoadProfileChillerThermal | loads_ton |  |  | 
-LoadProfileChillerThermal | monthly_fraction |  |  | 
-LoadProfileChillerThermal | monthly_tonhour |  |  | 
-LoadProfileChillerThermal | percent_share |  |  | 
-NewBoiler | boiler_efficiency |  |  | 
-NewBoiler | can_supply_steam_turbine |  |  | 
-NewBoiler | emissions_factor_lb_CO2_per_mmbtu |  |  | 
-NewBoiler | emissions_factor_lb_NOx_per_mmbtu |  |  | 
-NewBoiler | emissions_factor_lb_PM25_per_mmbtu |  |  | 
-NewBoiler | emissions_factor_lb_SO2_per_mmbtu |  |  | 
-NewBoiler | installed_cost_us_dollars_per_mmbtu_per_hr |  |  | 
-NewBoiler | macrs_bonus_pct |  |  | 
-NewBoiler | macrs_option_years |  |  | 
-NewBoiler | max_mmbtu_per_hr |  |  | 
-NewBoiler | min_mmbtu_per_hr |  |  | 
-NewBoiler | om_cost_us_dollars_per_mmbtu |  |  | 
-NewBoiler | om_cost_us_dollars_per_mmbtu_per_hr |  |  |  
-Scenario | optimality_tolerance_bau |  |  | 
-Scenario | optimality_tolerance_techs |  |  | 
-Scenario | user_uuid |  |  | 
-Scenario | webtool_uuid |  |  | 
-Site | elevation_ft |  |  | 
-Site | outdoor_air_temp_degF |  |  | 
-SteamTurbine | can_curtail |  |  | 
-SteamTurbine | can_export_beyond_site_load |  |  | 
-SteamTurbine | can_net_meter |  |  | 
-SteamTurbine | can_wholesale |  |  | 
-SteamTurbine | electric_produced_to_thermal_consumed_ratio |  |  | 
-SteamTurbine | gearbox_generator_efficiency |  |  | 
-SteamTurbine | inlet_steam_pressure_psig |  |  | 
-SteamTurbine | inlet_steam_superheat_degF |  |  | 
-SteamTurbine | inlet_steam_temperature_degF |  |  | 
-SteamTurbine | installed_cost_us_dollars_per_kw |  |  | 
-SteamTurbine | is_condensing |  |  | 
-SteamTurbine | isentropic_efficiency |  |  | 
-SteamTurbine | macrs_bonus_pct |  |  | 
-SteamTurbine | macrs_option_years |  |  | 
-SteamTurbine | max_kw |  |  | 
-SteamTurbine | min_kw |  |  | 
-SteamTurbine | net_to_gross_electric_ratio |  |  | 
-SteamTurbine | om_cost_us_dollars_per_kw |  |  | 
-SteamTurbine | om_cost_us_dollars_per_kwh |  |  | 
-SteamTurbine | outlet_steam_min_vapor_fraction |  |  | 
-SteamTurbine | outlet_steam_pressure_psig |  |  | 
-SteamTurbine | size_class |  |  | 
-SteamTurbine | thermal_produced_to_thermal_consumed_ratio |  |  | 
-Wind | can_export_beyond_site_load |  |  | 
-Wind | installed_cost_us_dollars_per_kw |  |  | 
-Wind | macrs_bonus_pct |  |  | 
-Wind | macrs_itc_reduction |  |  | 
-Wind | macrs_option_years |  |  | 
-Wind | max_kw |  |  | 
-Wind | min_kw |  |  | 
 |  |  | Wind | can_export_beyond_nem_limit |
 |  |  | Wind | operating_reserve_required_pct |
  |  |  | DomesticHotWaterLoad | annual_mmbtu | 
