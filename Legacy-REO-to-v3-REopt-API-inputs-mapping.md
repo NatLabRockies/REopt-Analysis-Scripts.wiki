@@ -266,8 +266,8 @@ Generator | existing_kw | Generator | existing_kw
 Generator | federal_itc_pct | Generator | federal_itc_fraction
 Generator | federal_rebate_us_dollars_per_kw | Generator | federal_rebate_per_kw
 Generator | fuel_avail_gal | Generator | fuel_avail_gal
-Generator | fuel_intercept_gal_per_hr | Generator | fuel_intercept_gal_per_hr
-Generator | fuel_slope_gal_per_kwh | Generator | fuel_slope_gal_per_kwh
+Generator | fuel_intercept_gal_per_hr | Generator | electric_efficiency_half_load
+Generator | fuel_slope_gal_per_kwh | Generator | electric_efficiency_full_load
 Generator | generator_fuel_percent_RE | Generator | fuel_renewable_energy_fraction
 Generator | generator_only_runs_during_grid_outage | Generator | only_runs_during_grid_outage
 Generator | installed_cost_us_dollars_per_kw | Generator | installed_cost_per_kw
