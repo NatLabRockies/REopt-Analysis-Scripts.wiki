@@ -394,9 +394,103 @@ PV | utility_rebate_us_dollars_per_kw | PV | utility_rebate_per_kw
 --- | (Added in v3) | PV (Not yet in v3) | acres_per_kw
 Scenario | optimality_tolerance_techs | Settings | optimality_tolerance
 Scenario | optimality_tolerance_bau | Settings | optimality_tolerance
+  |   | Settings | run_bau
+Scenario | add_soc_incentive | Settings | add_soc_incentive
+Scenario | include_climate_in_objective | Settings | include_climate_in_objective
+Scenario | include_health_in_objective | Settings | include_health_in_objective
+Scenario | off_grid_flag | Settings | off_grid_flag
+Scenario | time_steps_per_hour | Settings | time_steps_per_hour
+Scenario | timeout_seconds | Settings | timeout_seconds
+Scenario | user_uuid | APIMeta | user_uuid
+Scenario | webtool_uuid | APIMeta | webtool_uuid
+Site | co2_emissions_reduction_max_pct | Site | CO2_emissions_reduction_max_fraction
+Site | co2_emissions_reduction_min_pct | Site | CO2_emissions_reduction_min_fraction
+Site | include_exported_elec_emissions_in_total | Site | include_exported_elec_emissions_in_total
+Site | include_exported_renewable_electricity_in_total | Site | include_exported_renewable_electricity_in_total
+Site | land_acres | Site | land_acres
+Site | latitude | Site | latitude
+Site | longitude | Site | longitude
+Site | renewable_electricity_max_pct | Site | renewable_electricity_max_fraction
+Site | renewable_electricity_min_pct | Site | renewable_electricity_min_fraction
+Site | roof_squarefeet | Site | roof_squarefeet
+Site | elevation_ft | --- | (Removed in v3)
+Site | outdoor_air_temp_degF | --- | (Removed in v3)
+--- | (Added in v3) | Site | min_resil_time_steps
+--- | (Added in v3) | Site | mg_tech_sizes_equal_grid_sizes
+--- | (Added in v3) | Site | node
+--- | (Added in v3) | Site | bau_emissions_lb_CO2_per_year
+--- | (Added in v3) | Site | bau_grid_emissions_lb_CO2_per_year
+--- | (Added in v3) | SpaceHeatingLoad | annual_mmbtu
+--- | (Added in v3) | SpaceHeatingLoad | doe_reference_name
+--- | (Added in v3) | SpaceHeatingLoad | fuel_loads_mmbtu_per_hour
+--- | (Added in v3) | SpaceHeatingLoad | monthly_mmbtu
+--- | (Added in v3) | SpaceHeatingLoad | blended_doe_reference_names
+--- | (Added in v3) | SpaceHeatingLoad | blended_doe_reference_percents
+--- | (Added in v3) | SpaceHeatingLoad | addressable_load_fraction
+LoadProfileBoilerFuel | annual_mmbtu | (Changed in v3) | (Split into SpaceHeatingLoad and   DomesticHotWaterLoad in v3)
+LoadProfileBoilerFuel | doe_reference_name | (Changed in v3) | (Split into SpaceHeatingLoad and   DomesticHotWaterLoad in v3)
+LoadProfileBoilerFuel | loads_mmbtu_per_hour | (Changed in v3) | (Split into SpaceHeatingLoad and   DomesticHotWaterLoad in v3)
+LoadProfileBoilerFuel | monthly_mmbtu | (Changed in v3) | (Split into SpaceHeatingLoad and   DomesticHotWaterLoad in v3)
+LoadProfileBoilerFuel | percent_share | (Changed in v3) | (Split into SpaceHeatingLoad and   DomesticHotWaterLoad in v3)
+LoadProfileBoilerFuel | space_heating_fraction_of_heating_load | (Changed in v3) | (Split into SpaceHeatingLoad and   DomesticHotWaterLoad in v3)
+LoadProfileBoilerFuel | addressable_load_fraction | (Changed in v3) | (Split into SpaceHeatingLoad and   DomesticHotWaterLoad in v3)
+SteamTurbine | can_curtail | SteamTurbine (Not yet in v3) | can_curtail
+SteamTurbine | can_export_beyond_site_load | SteamTurbine (Not yet in v3) | can_export_beyond_nem_limit
+SteamTurbine | can_net_meter | SteamTurbine (Not yet in v3) | can_net_meter
+SteamTurbine | can_wholesale | SteamTurbine (Not yet in v3) | can_wholesale
+SteamTurbine | electric_produced_to_thermal_consumed_ratio | SteamTurbine (Not yet in v3) | electric_produced_to_thermal_consumed_ratio
+SteamTurbine | gearbox_generator_efficiency | SteamTurbine (Not yet in v3) | gearbox_generator_efficiency
+SteamTurbine | inlet_steam_pressure_psig | SteamTurbine (Not yet in v3) | inlet_steam_pressure_psig
+SteamTurbine | inlet_steam_superheat_degF | SteamTurbine (Not yet in v3) | inlet_steam_superheat_degF
+SteamTurbine | inlet_steam_temperature_degF | SteamTurbine (Not yet in v3) | inlet_steam_temperature_degF
+SteamTurbine | installed_cost_us_dollars_per_kw | SteamTurbine (Not yet in v3) | installed_cost_per_kw
+SteamTurbine | is_condensing | SteamTurbine (Not yet in v3) | is_condensing
+SteamTurbine | isentropic_efficiency | SteamTurbine (Not yet in v3) | isentropic_efficiency
+SteamTurbine | macrs_bonus_pct | SteamTurbine (Not yet in v3) | macrs_bonus_fraction
+SteamTurbine | macrs_option_years | SteamTurbine (Not yet in v3) | macrs_option_years
+SteamTurbine | max_kw | SteamTurbine (Not yet in v3) | max_kw
+SteamTurbine | min_kw | SteamTurbine (Not yet in v3) | min_kw
+SteamTurbine | net_to_gross_electric_ratio | SteamTurbine (Not yet in v3) | net_to_gross_electric_ratio
+SteamTurbine | om_cost_us_dollars_per_kw | SteamTurbine (Not yet in v3) | om_cost_per_kw
+SteamTurbine | om_cost_us_dollars_per_kwh | SteamTurbine (Not yet in v3) | om_cost_per_kwh
+SteamTurbine | outlet_steam_min_vapor_fraction | SteamTurbine (Not yet in v3) | outlet_steam_min_vapor_fraction
+SteamTurbine | outlet_steam_pressure_psig | SteamTurbine (Not yet in v3) | outlet_steam_pressure_psig
+SteamTurbine | size_class | SteamTurbine (Not yet in v3) | size_class
+SteamTurbine | thermal_produced_to_thermal_consumed_ratio | SteamTurbine (Not yet in v3) | thermal_produced_to_thermal_consumed_ratio
+Wind | can_curtail | Wind | can_curtail
+Wind | can_export_beyond_site_load | Wind | can_export_beyond_nem_limit
+Wind | can_net_meter | Wind | can_net_meter
+Wind | can_wholesale | Wind | can_wholesale
+Wind | federal_itc_pct | Wind | federal_itc_fraction
+Wind | federal_rebate_us_dollars_per_kw | Wind | federal_rebate_per_kw
+Wind | installed_cost_us_dollars_per_kw | Wind | installed_cost_per_kw
+Wind | macrs_bonus_pct | Wind | macrs_bonus_fraction
+Wind | macrs_itc_reduction | Wind | macrs_itc_reduction
+Wind | macrs_option_years | Wind | macrs_option_years
+Wind | max_kw | Wind | max_kw
+Wind | min_kw | Wind | min_kw
+Wind | om_cost_us_dollars_per_kw | Wind | om_cost_per_kw
+--- | (Added in v3) | Wind | operating_reserve_required_fraction
+Wind | pbi_max_us_dollars | Wind | production_incentive_max_benefit
+Wind | pbi_system_max_kw | Wind | production_incentive_max_kw
+Wind | pbi_us_dollars_per_kwh | Wind | production_incentive_per_kwh
+Wind | pbi_years | Wind | production_incentive_years
+Wind | pressure_atmospheres | Wind | pressure_atmospheres
+Wind | prod_factor_series_kw | Wind | production_factor_series
+Wind | size_class | Wind | size_class
+Wind | state_ibi_max_us_dollars | Wind | state_ibi_max
+Wind | state_ibi_pct | Wind | state_ibi_fraction
+Wind | state_rebate_max_us_dollars | Wind | state_rebate_max
+Wind | state_rebate_us_dollars_per_kw | Wind | state_rebate_per_kw
+Wind | temperature_celsius | Wind | temperature_celsius
+Wind | utility_ibi_max_us_dollars | Wind | utility_ibi_max
+Wind | utility_ibi_pct | Wind | utility_ibi_fraction
+Wind | utility_rebate_max_us_dollars | Wind | utility_rebate_max
+Wind | utility_rebate_us_dollars_per_kw | Wind | utility_rebate_per_kw
+Wind | wind_direction_degrees | Wind | wind_direction_degrees
+Wind | wind_meters_per_sec | Wind | wind_meters_per_sec
 
- 
- 
+
 
 
 
@@ -415,17 +509,14 @@ AbsorptionChiller | year_one_absorp_chl_thermal_production_tonhr | AbsorptionChi
 AbsorptionChiller | year_one_absorp_chl_thermal_to_load_series_ton | AbsorptionChiller (Not yet in v3) | thermal_to_load_series_ton
 AbsorptionChiller | year_one_absorp_chl_thermal_to_tes_series_ton | AbsorptionChiller (Not yet in v3) | thermal_to_storage_series_ton
 --- | (Added in v3) | AbsorptionChiller (Not yet in v3) | size_kw
-FuelTariff | total_newboiler_fuel_cost_us_dollars | Boiler | lifecycle_fuel_cost_after_tax
-FuelTariff | year_one_newboiler_fuel_cost_us_dollars | Boiler | year_one_fuel_cost_before_tax
-NewBoiler | size_mmbtu_per_hr | Boiler | size_mmbtu_per_hour
-NewBoiler | year_one_boiler_fuel_consumption_mmbtu | Boiler | annual_fuel_consumption_mmbtu
-NewBoiler | year_one_boiler_fuel_consumption_series_mmbtu_per_hr | Boiler | fuel_consumption_series_mmbtu_per_hour
-NewBoiler | year_one_boiler_thermal_production_mmbtu | Boiler | annual_thermal_production_mmbtu
-NewBoiler | year_one_boiler_thermal_production_series_mmbtu_per_hr | Boiler | thermal_production_series_mmbtu_per_hour
-NewBoiler | year_one_thermal_to_load_series_mmbtu_per_hour | Boiler | thermal_to_load_series_mmbtu_per_hour
-NewBoiler | year_one_thermal_to_steamturbine_series_mmbtu_per_hour | Boiler | thermal_to_steamturbine_series_mmbtu_per_hour
-NewBoiler | year_one_thermal_to_tes_series_mmbtu_per_hour | Boiler | thermal_to_storage_series_mmbtu_per_hour
---- | (Added in v3) | Boiler | lifecycle_per_unit_prod_om_costs
+Boiler | year_one_boiler_fuel_consumption_mmbtu | ExistingBoiler | annual_fuel_consumption_mmbtu
+Boiler | year_one_boiler_fuel_consumption_mmbtu_bau | ExistingBoiler (Not yet   in v3)
+Boiler | year_one_boiler_fuel_consumption_series_mmbtu_per_hr | ExistingBoiler | fuel_consumption_series_mmbtu_per_hour
+Boiler | year_one_boiler_thermal_production_mmbtu | ExistingBoiler | annual_thermal_production_mmbtu
+Boiler | year_one_boiler_thermal_production_series_mmbtu_per_hr | ExistingBoiler | thermal_production_series_mmbtu_per_hour
+Boiler | year_one_thermal_to_load_series_mmbtu_per_hour | ExistingBoiler | thermal_to_load_series_mmbtu_per_hour
+Boiler | year_one_thermal_to_steamturbine_series_mmbtu_per_hour | ExistingBoiler | thermal_to_steamturbine_series_mmbtu_per_hour
+Boiler | year_one_thermal_to_tes_series_mmbtu_per_hour | ExistingBoiler | thermal_to_storage_series_mmbtu_per_hour
 CHP | size_kw | CHP | size_kw
 CHP | size_supplementary_firing_kw | CHP | size_supplemental_firing_kw
 CHP | year_one_electric_energy_produced_kwh | CHP | annual_electric_production_kwh
@@ -440,42 +531,29 @@ CHP | year_one_to_battery_series_kw | CHP | electric_to_storage_series_kw
 CHP | year_one_to_grid_series_kw | CHP | electric_to_grid_series_kw
 CHP | year_one_to_load_series_kw | CHP | electric_to_load_series_kw
 --- | (Added in v3) | CHP | thermal_production_series_mmbtu_per_hour
-ElectricTariff | total_chp_standby_cost_us_dollars | CHP | lifecycle_standby_cost_after_tax
-ElectricTariff | year_one_chp_standby_cost_us_dollars | CHP | year_one_standby_cost_before_tax
-FuelTariff | total_chp_fuel_cost_us_dollars | CHP | lifecycle_fuel_cost_after_tax
-FuelTariff | year_one_chp_fuel_cost_us_dollars | CHP | year_one_fuel_cost_before_tax
 ColdTES | size_gal | ColdThermalStorage | size_gal
 ColdTES | year_one_cold_tes_soc_series_pct | ColdThermalStorage | soc_series_fraction
 ColdTES | year_one_thermal_from_cold_tes_series_ton | ColdThermalStorage | storage_to_load_series_ton
 LoadProfileChillerThermal | year_one_chiller_thermal_load_series_ton | CoolingLoad | load_series_ton
   |   | CoolingLoad | annual_calculated_tonhour
+LoadProfileChillerThermal | year_one_chiller_electric_load_series_kw | CoolingLoad | electric_chiller_base_load_series_kw
 LoadProfileChillerThermal | annual_calculated_kwh_bau | CoolingLoad | annual_electric_chiller_base_load_kwh
 LoadProfileChillerThermal | year_one_chiller_electric_load_series_kw_bau | CoolingLoad | electric_chiller_base_load_series_kw
-LoadProfileChillerThermal | year_one_chiller_electric_load_series_kw | CoolingLoad  |  electric_chiller_base_load_series_kw
-LoadProfile | annual_calculated_kwh | ElectricLoad | annual_calculated_kwh
-LoadProfile | critical_load_series_kw | ElectricLoad | critical_load_series_kw
-LoadProfile | load_met_pct | ElectricLoad | offgrid_load_met_fraction
-LoadProfile | load_met_series_kw | ElectricLoad | offgrid_load_met_series_kw
-LoadProfile | total_sr_required | ElectricLoad | offgrid_annual_oper_res_required_series_kwh
-LoadProfile | year_one_electric_load_series_kw | ElectricLoad | load_series_kw
-LoadProfile | bau_sustained_time_steps | --- | (Removed in v3)
-LoadProfile | resilience_check_flag | --- | (Removed in v3)
-LoadProfile | sr_required_series_kw | --- | (Removed in v3)
-LoadProfile | sustain_hours | --- | (Removed in v3)
-LoadProfile | total_sr_provided | --- | (Removed in v3)
-LoadProfileBoilerFuel | annual_calculated_boiler_fuel_load_mmbtu_bau |   |  
-LoadProfileBoilerFuel | year_one_boiler_fuel_load_series_mmbtu_per_hr |   |  
-LoadProfileBoilerFuel | year_one_boiler_thermal_load_series_mmbtu_per_hr |   |  
-Storage | size_kw | ElectricStorage | size_kw
-Storage | size_kwh | ElectricStorage | size_kwh
-Storage | sr_provided_series_kw | ElectricStorage |  
-Storage | year_one_soc_series_pct | ElectricStorage | soc_series_fraction
-Storage | year_one_to_grid_series_kw | ElectricStorage |  
-Storage | year_one_to_load_series_kw | ElectricStorage | storage_to_load_series_kw
---- | (Added in v3) | ElectricStorage | initial_capital_cost
---- | (Added in v3) | ElectricStorage | state_of_health
---- | (Added in v3) | ElectricStorage | maintenance_cost
---- | (Added in v3) | ElectricStorage | replacement_month
+ElectricChiller | year_one_electric_chiller_electric_consumption_kwh | ExistingChiller | annual_electric_consumption_kwh
+ElectricChiller | year_one_electric_chiller_electric_consumption_series_kw | ExistingChiller | electric_consumption_series_kw
+ElectricChiller | year_one_electric_chiller_thermal_production_tonhr | ExistingChiller | annual_thermal_production_tonhour
+ElectricChiller | year_one_electric_chiller_thermal_to_load_series_ton | ExistingChiller | thermal_to_load_series_ton
+ElectricChiller | year_one_electric_chiller_thermal_to_tes_series_ton | ExistingChiller | thermal_to_storage_series_ton
+ElectricTariff | emissions_region | ElectricUtility | emissions_region
+ElectricTariff | lifecycle_emissions_tCO2 | ElectricUtility | lifecycle_emissions_tonnes_CO2
+ElectricTariff | lifecycle_emissions_tCO2_bau | ElectricUtility | lifecycle_emissions_tonnes_CO2_bau
+ElectricTariff | lifecycle_emissions_tNOx | ElectricUtility | lifecycle_emissions_tonnes_NOx
+ElectricTariff | lifecycle_emissions_tNOx_bau | ElectricUtility | lifecycle_emissions_tonnes_Nox_bau
+ElectricTariff | lifecycle_emissions_tPM25 | ElectricUtility | lifecycle_emissions_tonnes_PM25
+ElectricTariff | lifecycle_emissions_tPM25_bau | ElectricUtility | lifecycle_emissions_tonnes_PM25_bau
+ElectricTariff | lifecycle_emissions_tSO2 | ElectricUtility | lifecycle_emissions_tonnes_SO2
+ElectricTariff | lifecycle_emissions_tSO2_bau | ElectricUtility | lifecycle_emissions_tonnes_SO2_bau
+ElectricTariff | total_chp_standby_cost_us_dollars | CHP | lifecycle_standby_cost_after_tax
 ElectricTariff | total_coincident_peak_cost_bau_us_dollars | ElectricTariff | lifecycle_coincident_peak_cost_after_tax_bau
 ElectricTariff | total_coincident_peak_cost_us_dollars | ElectricTariff | lifecycle_coincident_peak_cost_after_tax
 ElectricTariff | total_demand_cost_bau_us_dollars | ElectricTariff | lifecycle_demand_cost_after_tax_bau
@@ -490,29 +568,12 @@ ElectricTariff | total_min_charge_adder_bau_us_dollars | ElectricTariff | lifecy
 ElectricTariff | total_min_charge_adder_us_dollars | ElectricTariff | lifecycle_min_charge_adder_after_tax
 ElectricTariff | year_one_bill_bau_us_dollars | ElectricTariff | year_one_bill_before_tax_bau
 ElectricTariff | year_one_bill_us_dollars | ElectricTariff | year_one_bill_before_tax
+ElectricTariff | year_one_chp_standby_cost_us_dollars | CHP | year_one_standby_cost_before_tax
 ElectricTariff | year_one_coincident_peak_cost_bau_us_dollars | ElectricTariff | year_one_coincident_peak_cost_before_tax_bau
 ElectricTariff | year_one_coincident_peak_cost_us_dollars | ElectricTariff | year_one_coincident_peak_cost_before_tax
 ElectricTariff | year_one_demand_cost_bau_us_dollars | ElectricTariff | year_one_demand_cost_before_tax_bau
+ElectricTariff | year_one_demand_cost_series_us_dollars_per_kw | ElectricTariff (Not yet   in v3)
 ElectricTariff | year_one_demand_cost_us_dollars | ElectricTariff | year_one_demand_cost_before_tax
-ElectricTariff | year_one_energy_cost_bau_us_dollars | ElectricTariff | year_one_energy_cost_before_tax_bau
-ElectricTariff | year_one_energy_cost_us_dollars | ElectricTariff | year_one_energy_cost_before_tax
-ElectricTariff | year_one_export_benefit_bau_us_dollars | ElectricTariff | year_one_export_benefit_before_tax_bau
-ElectricTariff | year_one_export_benefit_us_dollars | ElectricTariff | year_one_export_benefit_before_tax
-ElectricTariff | year_one_fixed_cost_bau_us_dollars | ElectricTariff | year_one_fixed_cost_before_tax_bau
-ElectricTariff | year_one_fixed_cost_us_dollars | ElectricTariff | year_one_fixed_cost_before_tax
-ElectricTariff | year_one_min_charge_adder_bau_us_dollars | ElectricTariff | year_one_min_charge_adder_before_tax_bau
-ElectricTariff | year_one_min_charge_adder_us_dollars | ElectricTariff | year_one_min_charge_adder_before_tax
-ElectricTariff | year_one_demand_cost_series_us_dollars_per_kw | ElectricTariff (Not yet in v3) |  
-ElectricTariff | year_one_energy_cost_series_us_dollars_per_kwh | ElectricTariff (Not yet in v3) |  
-ElectricTariff | emissions_region | ElectricUtility | emissions_region
-ElectricTariff | lifecycle_emissions_tCO2 | ElectricUtility | lifecycle_emissions_tonnes_CO2
-ElectricTariff | lifecycle_emissions_tCO2_bau | ElectricUtility | lifecycle_emissions_tonnes_CO2_bau
-ElectricTariff | lifecycle_emissions_tNOx | ElectricUtility | lifecycle_emissions_tonnes_NOx
-ElectricTariff | lifecycle_emissions_tNOx_bau | ElectricUtility | lifecycle_emissions_tonnes_Nox_bau
-ElectricTariff | lifecycle_emissions_tPM25 | ElectricUtility | lifecycle_emissions_tonnes_PM25
-ElectricTariff | lifecycle_emissions_tPM25_bau | ElectricUtility | lifecycle_emissions_tonnes_PM25_bau
-ElectricTariff | lifecycle_emissions_tSO2 | ElectricUtility | lifecycle_emissions_tonnes_SO2
-ElectricTariff | lifecycle_emissions_tSO2_bau | ElectricUtility | lifecycle_emissions_tonnes_SO2_bau
 ElectricTariff | year_one_emissions_tCO2 | ElectricUtility | annual_emissions_tonnes_CO2
 ElectricTariff | year_one_emissions_tCO2_bau | ElectricUtility | annual_emissions_tonnes_CO2_bau
 ElectricTariff | year_one_emissions_tNOx | ElectricUtility | annual_emissions_tonnes_NOx
@@ -521,29 +582,21 @@ ElectricTariff | year_one_emissions_tPM25 | ElectricUtility | annual_emissions_t
 ElectricTariff | year_one_emissions_tPM25_bau | ElectricUtility | annual_emissions_tonnes_PM25_bau
 ElectricTariff | year_one_emissions_tSO2 | ElectricUtility | annual_emissions_tonnes_SO2
 ElectricTariff | year_one_emissions_tSO2_bau | ElectricUtility | annual_emissions_tonnes_SO2_bau
+ElectricTariff | year_one_energy_cost_bau_us_dollars | ElectricTariff | year_one_energy_cost_before_tax_bau
+ElectricTariff | year_one_energy_cost_series_us_dollars_per_kwh | ElectricTariff (Not yet   in v3)
+ElectricTariff | year_one_energy_cost_us_dollars | ElectricTariff | year_one_energy_cost_before_tax
 ElectricTariff | year_one_energy_supplied_kwh | ElectricUtility | annual_energy_supplied_kwh
 ElectricTariff | year_one_energy_supplied_kwh_bau | ElectricUtility | annual_energy_supplied_kwh_bau
+ElectricTariff | year_one_export_benefit_bau_us_dollars | ElectricTariff | year_one_export_benefit_before_tax_bau
+ElectricTariff | year_one_export_benefit_us_dollars | ElectricTariff | year_one_export_benefit_before_tax
+ElectricTariff | year_one_fixed_cost_bau_us_dollars | ElectricTariff | year_one_fixed_cost_before_tax_bau
+ElectricTariff | year_one_fixed_cost_us_dollars | ElectricTariff | year_one_fixed_cost_before_tax
+ElectricTariff | year_one_min_charge_adder_bau_us_dollars | ElectricTariff | year_one_min_charge_adder_before_tax_bau
+ElectricTariff | year_one_min_charge_adder_us_dollars | ElectricTariff | year_one_min_charge_adder_before_tax
 ElectricTariff | year_one_to_battery_series_kw | ElectricUtility | electric_to_storage_series_kw
 ElectricTariff | year_one_to_load_series_bau_kw | ElectricUtility | electric_to_load_series_kw_bau
 ElectricTariff | year_one_to_load_series_kw | ElectricUtility | electric_to_load_series_kw
 --- | (Added in v3) | ElectricUtility | distance_to_emissions_region_meters
-Boiler | year_one_boiler_fuel_consumption_mmbtu | ExistingBoiler | annual_fuel_consumption_mmbtu
-Boiler | year_one_boiler_fuel_consumption_series_mmbtu_per_hr | ExistingBoiler | fuel_consumption_series_mmbtu_per_hour
-Boiler | year_one_boiler_thermal_production_mmbtu | ExistingBoiler | annual_thermal_production_mmbtu
-Boiler | year_one_boiler_thermal_production_series_mmbtu_per_hr | ExistingBoiler | thermal_production_series_mmbtu_per_hour
-Boiler | year_one_thermal_to_load_series_mmbtu_per_hour | ExistingBoiler | thermal_to_load_series_mmbtu_per_hour
-Boiler | year_one_thermal_to_steamturbine_series_mmbtu_per_hour | ExistingBoiler | thermal_to_steamturbine_series_mmbtu_per_hour
-Boiler | year_one_thermal_to_tes_series_mmbtu_per_hour | ExistingBoiler | thermal_to_storage_series_mmbtu_per_hour
-FuelTariff | total_boiler_fuel_cost_bau_us_dollars | ExistingBoiler | lifecycle_fuel_cost_after_tax_bau
-FuelTariff | total_boiler_fuel_cost_us_dollars | ExistingBoiler | lifecycle_fuel_cost_after_tax
-FuelTariff | year_one_boiler_fuel_cost_us_dollars | ExistingBoiler | year_one_fuel_cost_before_tax
-Boiler | year_one_boiler_fuel_consumption_mmbtu_bau | ExistingBoiler (Not yet in v3) |  
-ElectricChiller | year_one_electric_chiller_electric_consumption_kwh | ExistingChiller | annual_electric_consumption_kwh
-ElectricChiller | year_one_electric_chiller_electric_consumption_series_kw | ExistingChiller | electric_consumption_series_kw
-ElectricChiller | year_one_electric_chiller_thermal_production_tonhr | ExistingChiller | annual_thermal_production_tonhour
-ElectricChiller | year_one_electric_chiller_thermal_to_load_series_ton | ExistingChiller | thermal_to_load_series_ton
-ElectricChiller | year_one_electric_chiller_thermal_to_tes_series_ton | ExistingChiller | thermal_to_storage_series_ton
-FuelTariff | year_one_boiler_fuel_cost_bau_us_dollars |   |  
 Financial | additional_cap_costs_us_dollars | Financial | lifecycle_offgrid_other_capital_costs
 Financial | annualized_payment_to_third_party_us_dollars | Financial | annualized_payment_to_third_party
 Financial | developer_annual_free_cashflow_series_bau_us_dollars | Financial | developer_annual_free_cashflows
@@ -598,6 +651,15 @@ Site | lifecycle_emissions_cost_Health_bau | Financial | lifecycle_emissions_cos
 --- | (Added in v3) | FlexibleHVAC | purchased
 --- | (Added in v3) | FlexibleHVAC | temperatures_degC_node_by_time
 --- | (Added in v3) | FlexibleHVAC | upgrade_cost
+FuelTariff | total_boiler_fuel_cost_bau_us_dollars | ExistingBoiler | lifecycle_fuel_cost_after_tax_bau
+FuelTariff | total_boiler_fuel_cost_us_dollars | ExistingBoiler | lifecycle_fuel_cost_after_tax
+FuelTariff | total_chp_fuel_cost_us_dollars | CHP | lifecycle_fuel_cost_after_tax
+FuelTariff | total_newboiler_fuel_cost_us_dollars | Boiler | lifecycle_fuel_cost_after_tax
+FuelTariff | year_one_boiler_fuel_cost_bau_us_dollars |   |  
+FuelTariff | year_one_boiler_fuel_cost_us_dollars | ExistingBoiler | year_one_fuel_cost_before_tax
+FuelTariff | year_one_chp_fuel_cost_us_dollars | CHP | year_one_fuel_cost_before_tax
+FuelTariff | year_one_newboiler_fuel_cost_us_dollars | Boiler | year_one_fuel_cost_before_tax
+Generator | average_yearly_energy_exported_kwh | --- | (Removed in v3)
 Generator | average_yearly_energy_produced_kwh | Generator | annual_energy_produced_kwh
 Generator | existing_gen_total_fixed_om_cost_us_dollars | Generator | lifecycle_fixed_om_cost_bau
 Generator | existing_gen_total_fuel_cost_us_dollars | Generator | lifecycle_fuel_cost_after_tax_bau
@@ -621,15 +683,14 @@ Generator | year_one_to_battery_series_kw | Generator | electric_to_storage_seri
 Generator | year_one_to_grid_series_kw | Generator | electric_to_grid_series_kw
 Generator | year_one_to_load_series_kw | Generator | electric_to_load_series_kw
 Generator | year_one_variable_om_cost_us_dollars | Generator | year_one_variable_om_cost_before_tax
-Generator | average_yearly_energy_exported_kwh | --- | (Removed in v3)
---- | (Added in v3) | GHP (Not yet in v3) | ghp_option_chosen
---- | (Added in v3) | GHP (Not yet in v3) | heating_thermal_load_reduction_with_ghp_kw
---- | (Added in v3) | GHP (Not yet in v3) | cooling_thermal_load_reduction_with_ghp_kw
 GHP | cooling_thermal_reduction_series_ton |   |  
 GHP | ghp_chosen_uuid |   |  
 GHP | ghpghx_chosen_outputs |   |  
 GHP | size_heat_pump_ton |   |  
 GHP | space_heating_thermal_reduction_series_mmbtu_per_hr |   |  
+--- | (Added in v3) | GHP (Not yet in v3) | ghp_option_chosen
+--- | (Added in v3) | GHP (Not yet in v3) | heating_thermal_load_reduction_with_ghp_kw
+--- | (Added in v3) | GHP (Not yet in v3) | cooling_thermal_load_reduction_with_ghp_kw
 --- | (Added in v3) | HeatingLoad | dhw_thermal_load_series_mmbtu_per_hour
 --- | (Added in v3) | HeatingLoad | space_heating_thermal_load_series_mmbtu_per_hour
 --- | (Added in v3) | HeatingLoad | total_heating_thermal_load_series_mmbtu_per_hour
@@ -639,6 +700,29 @@ GHP | space_heating_thermal_reduction_series_mmbtu_per_hr |   |  
 HotTES | size_gal | HotThermalStorage | size_gal
 HotTES | year_one_hot_tes_soc_series_pct | HotThermalStorage | soc_series_fraction
 HotTES | year_one_thermal_from_hot_tes_series_mmbtu_per_hr | HotThermalStorage | storage_to_load_series_mmbtu_per_hour
+LoadProfile | annual_calculated_kwh | ElectricLoad | annual_calculated_kwh
+LoadProfile | bau_sustained_time_steps | --- | (Removed in v3)
+LoadProfile | critical_load_series_kw | ElectricLoad | critical_load_series_kw
+LoadProfile | load_met_pct | ElectricLoad | offgrid_load_met_fraction
+LoadProfile | load_met_series_kw | ElectricLoad | offgrid_load_met_series_kw
+LoadProfile | resilience_check_flag | --- | (Removed in v3)
+LoadProfile | sr_required_series_kw | --- | (Removed in v3)
+LoadProfile | sustain_hours | --- | (Removed in v3)
+LoadProfile | total_sr_provided | --- | (Removed in v3)
+LoadProfile | total_sr_required | ElectricLoad | offgrid_annual_oper_res_required_series_kwh
+LoadProfile | year_one_electric_load_series_kw | ElectricLoad | load_series_kw
+LoadProfileBoilerFuel | annual_calculated_boiler_fuel_load_mmbtu_bau |   |  
+LoadProfileBoilerFuel | year_one_boiler_fuel_load_series_mmbtu_per_hr |   |  
+LoadProfileBoilerFuel | year_one_boiler_thermal_load_series_mmbtu_per_hr |   |  
+NewBoiler | size_mmbtu_per_hr | Boiler | size_mmbtu_per_hour
+NewBoiler | year_one_boiler_fuel_consumption_mmbtu | Boiler | annual_fuel_consumption_mmbtu
+NewBoiler | year_one_boiler_fuel_consumption_series_mmbtu_per_hr | Boiler | fuel_consumption_series_mmbtu_per_hour
+NewBoiler | year_one_boiler_thermal_production_mmbtu | Boiler | annual_thermal_production_mmbtu
+NewBoiler | year_one_boiler_thermal_production_series_mmbtu_per_hr | Boiler | thermal_production_series_mmbtu_per_hour
+NewBoiler | year_one_thermal_to_load_series_mmbtu_per_hour | Boiler | thermal_to_load_series_mmbtu_per_hour
+NewBoiler | year_one_thermal_to_steamturbine_series_mmbtu_per_hour | Boiler | thermal_to_steamturbine_series_mmbtu_per_hour
+NewBoiler | year_one_thermal_to_tes_series_mmbtu_per_hour | Boiler | thermal_to_storage_series_mmbtu_per_hour
+--- | (Added in v3) | Boiler | lifecycle_per_unit_prod_om_costs
 --- | (Added in v3) | Outages | expected_outage_cost
 --- | (Added in v3) | Outages | max_outage_cost_per_outage_duration_series
 --- | (Added in v3) | Outages | unserved_load_series
@@ -736,16 +820,26 @@ SteamTurbine | year_one_thermal_to_tes_series_mmbtu_per_hour | SteamTurbine | th
 SteamTurbine | year_one_to_battery_series_kw | SteamTurbine | electric_to_storage_series_kw
 SteamTurbine | year_one_to_grid_series_kw | SteamTurbine | electric_to_grid_series_kw
 SteamTurbine | year_one_to_load_series_kw | SteamTurbine | electric_to_load_series_kw
+Storage | size_kw | ElectricStorage | size_kw
+Storage | size_kwh | ElectricStorage | size_kwh
+Storage | sr_provided_series_kw | ElectricStorage |  
+Storage | year_one_soc_series_pct | ElectricStorage | soc_series_fraction
+Storage | year_one_to_grid_series_kw | ElectricStorage |  
+Storage | year_one_to_load_series_kw | ElectricStorage | storage_to_load_series_kw
+--- | (Added in v3) | ElectricStorage | initial_capital_cost
+--- | (Added in v3) | ElectricStorage | state_of_health
+--- | (Added in v3) | ElectricStorage | maintenance_cost
+--- | (Added in v3) | ElectricStorage | replacement_month
 Wind | average_yearly_energy_exported_kwh | Wind | annual_energy_exported_kwh
 Wind | average_yearly_energy_produced_kwh | Wind | annual_energy_produced_kwh
 Wind | size_kw | Wind | size_kw
 Wind | year_one_curtailed_production_series_kw | Wind | electric_curtailed_series_kw
+Wind | year_one_energy_produced_kwh | --- | (Removed in v3)
+Wind | year_one_power_production_series_kw |   |  
 Wind | year_one_to_battery_series_kw | Wind | electric_to_storage_series_kw
 Wind | year_one_to_grid_series_kw | Wind | electric_to_grid_series_kw
 Wind | year_one_to_load_series_kw | Wind | electric_to_load_series_kw
 --- | (Added in v3) | Wind | lifecycle_om_cost_after_tax
 --- | (Added in v3) | Wind | year_one_om_cost_before_tax
 --- | (Added in v3) | Wind | lcoe_per_kwh
-Wind | year_one_power_production_series_kw |   |  
-Wind | year_one_energy_produced_kwh | --- | (Removed in v3)
 
