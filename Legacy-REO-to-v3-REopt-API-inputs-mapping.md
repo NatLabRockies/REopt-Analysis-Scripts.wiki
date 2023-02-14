@@ -451,7 +451,7 @@ LoadProfileChillerThermal | year_one_chiller_thermal_load_series_ton | CoolingLo
   |   | CoolingLoad | annual_calculated_tonhour
 LoadProfileChillerThermal | annual_calculated_kwh_bau | CoolingLoad | annual_electric_chiller_base_load_kwh
 LoadProfileChillerThermal | year_one_chiller_electric_load_series_kw_bau | CoolingLoad | electric_chiller_base_load_series_kw
-LoadProfileChillerThermal | year_one_chiller_electric_load_series_kw |   |  
+LoadProfileChillerThermal | year_one_chiller_electric_load_series_kw | CoolingLoad  |  electric_chiller_base_load_series_kw
 LoadProfile | annual_calculated_kwh | ElectricLoad | annual_calculated_kwh
 LoadProfile | critical_load_series_kw | ElectricLoad | critical_load_series_kw
 LoadProfile | load_met_pct | ElectricLoad | offgrid_load_met_fraction
