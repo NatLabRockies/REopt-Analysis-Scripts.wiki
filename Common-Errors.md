@@ -66,21 +66,26 @@ Jobs submitted to the _host/stable/job_ endpoint may also fail for various reaso
 {
     "inputs": {...},
     "messages": {
-      "errors": {
-          "file name and line #": [
-              "Error text....",....
-          ],
-          ...
-      }
-      "warnings": {
-          "file name and line #": [
-              "Warning text....",...
-          ],
-          ...
-      }
-      ....
+        "info": "When using doe_reference_name or blended_doe_reference_names for ElectricLoad the year is set to 2017 because the DoE load profiles start on a Sunday.",
+        "errors": {},
+        "warnings": {
+            "core_electric_utility.jl_170": [
+                " Cannot find hourly CO2 emissions for region nothing. Setting emissions to zero.",
+                " Cannot find hourly NOx emissions for region nothing. Setting emissions to zero.",
+                " Cannot find hourly SO2 emissions for region nothing. Setting emissions to zero.",
+                " Cannot find hourly PM25 emissions for region nothing. Setting emissions to zero."
+            ],
+            "core_electric_utility.jl_304": [
+                " Your site location (30.78",
+                " 112.45) is more than 5 miles from the nearest AVERT region. Cannot calculate emissions."
+            ],
+            "core_doe_commercial_reference_building_loads.jl_75": [
+                " Could not find latitudelongitude in U.S. Using geometrically nearest city."
+            ],
+            "core_electric_utility.jl_271": [
+                " Could not find AVERT region containing site latitudelongitude. Checking site proximity to AVERT regions."
+            ]
+        },
+        "has_stacktrace": "false"
     }
-    "outputs": {}
-    }
-}
 ```
