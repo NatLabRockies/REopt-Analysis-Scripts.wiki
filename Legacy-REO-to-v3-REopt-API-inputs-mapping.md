@@ -645,7 +645,7 @@ FuelTariff | total_fuel_cost_us_dollars | Financial | lifecycle_fuel_costs_after
 --- | (Added in v3) | Financial | lifecycle_outage_cost
 Site | lifecycle_emissions_cost_CO2 | Financial | lifecycle_emissions_cost_climate
 Site | lifecycle_emissions_cost_CO2_bau | Financial | lifecycle_emissions_cost_climate_bau
-Site | breakeven_cost_of_emissions_reduction_us_dollars_per_tCO2 | Financial | breakeven_cost_of_emissions_reduction_per_tonnes_CO2
+Site | breakeven_cost_of_emissions_reduction_us_dollars_per_tCO2 | Financial | breakeven_cost_of_emissions_reduction_per_tonne_CO2
 Site | lifecycle_emissions_cost_Health | Financial | lifecycle_emissions_cost_health
 Site | lifecycle_emissions_cost_Health_bau | Financial | lifecycle_emissions_cost_health_bau
 --- | (Added in v3) | FlexibleHVAC | purchased
