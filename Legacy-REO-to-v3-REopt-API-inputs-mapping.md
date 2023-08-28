@@ -9,10 +9,10 @@ This page explains how REopt inputs have changed from legacy REO API to new v3 R
 
 **Key changes to output data field names:**
 - Changes “total” to “lifecycle” and specifies “before_tax” versus “after_tax” for each relevant financial output
-     - e.g. total_energy_cost_us_dollars -> lifecycle_energy_cost_after_tax
+     - e.g. `total_energy_cost_us_dollars` -> `lifecycle_energy_cost_after_tax`
 - Power and thermal production profiles no longer use the “year_one” prefix, and instead just relies on the ending term e.g. “series_[unit]” to specify dispatch arrays
-     - e.g. year_one_to_load_series_kw -> electric_to_load_series_kw
-     - e.g. year_one_thermal_to_load_series_mmbtu_per_hour -> thermal_to_load_series_mmbtu_per_hour
+     - e.g. `year_one_to_load_series_kw` -> `electric_to_load_series_kw`
+     - e.g. `year_one_thermal_to_load_series_mmbtu_per_hour` -> `thermal_to_load_series_mmbtu_per_hour`
 - Spells out “tonnes” for emissions instead of “t”
      - e.g. `lifecycle_emissions_tCO2` -> `lifecycle_emissions_tonnes_CO2`
 - Spells out “hour” instead of “hr”, always, instead of inconsistently
