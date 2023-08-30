@@ -1,21 +1,4 @@
-This page explains how REopt inputs have changed from legacy REO API to new v3 REopt API. The inputs section details how the inputs processing has changed between legacy REO and v3 REopt API. Users who want to use v3 REopt API will have to set up their input JSON scenarios per the "JOB field parent" and "JOB field name" columns. For example `LoadProfileBoilerFuel` -> `doe_reference_name` field in REO app has moved to `SpaceHeatingLoad` key in the JOB app.
-
-**Key changes to input data field names:**
-- Removed “us_dollars” to all applicable cost parameters
-     - e.g. `installed_cost_us_dollars_per_kw` -> `installed_cost_per_kw`
-- Changed “pct” to “rate_fraction” for all applicable financial parameters, and to “fraction” for other relevant fraction-based inputs. The values were fractions already, just misnamed as pct (percent).
-     - e.g. `escalation_pct` -> `escalation_rate_fraction`
-     - e.g. `soc_min_pct` -> `soc_min_fraction`
-
-**Key changes to output data field names:**
-- Changes “total” to “lifecycle” and specifies “before_tax” versus “after_tax” for each relevant financial output
-     - e.g. `total_energy_cost_us_dollars` -> `lifecycle_energy_cost_after_tax`
-- Power and thermal production profiles no longer use the “year_one” prefix, and instead just relies on the ending term e.g. “series_[unit]” to specify dispatch arrays
-     - e.g. `year_one_to_load_series_kw` -> `electric_to_load_series_kw`
-     - e.g. `year_one_thermal_to_load_series_mmbtu_per_hour` -> `thermal_to_load_series_mmbtu_per_hour`
-- Spells out “tonnes” for emissions instead of “t”
-     - e.g. `lifecycle_emissions_tCO2` -> `lifecycle_emissions_tonnes_CO2`
-- Spells out “hour” instead of “hr”, always, instead of inconsistently
+DELETE PAGE ONCE TABLE BELOW IS TRANSITIONED. 
 
 # Inputs
 | REO field parent | REO field name | JOB field parent | JOB field name |
