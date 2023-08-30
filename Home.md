@@ -10,7 +10,7 @@ Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussi
 ## Outline of this Wiki:
 **Using the REopt API (V3+)**
 1. [Get API key and setup local environment](https://github.com/NREL/REopt-Analysis-Scripts/wiki/1.-Get-API-key-and-setup-local-environment)
-2. Run a job in the API 
+2. Run analyses using the API
 3. Job inputs and outputs
 4. Example scripts to use the REopt API
 5. API endpoints
