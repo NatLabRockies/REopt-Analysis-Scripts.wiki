@@ -1,5 +1,5 @@
 ## Welcome to the REopt-API-Analysis wiki!
-**NOTE:** The documentation in this wiki is for _using_ the API. For documentation on developing the REopt® API please go [here](https://github.com/NREL/REopt_Lite_API/wiki).
+**NOTE:** The documentation in this wiki is for _using_ the API. For documentation on _developing_ the REopt® API please go [here](https://github.com/NREL/REopt_Lite_API/wiki).
 
 The REopt API recommends an optimal mix of renewable energy, conventional generation, and energy storage technologies to meet cost savings and energy performance goals, including the hourly optimal operation of the system. In addition to this API, the [REopt Web Tool](https://reopt.nrel.gov/tool) provides an interface for interactively setting up input parameters. [Click here](https://reopt.nrel.gov/) for more information about the REopt model.
 
