@@ -7,6 +7,10 @@ The REopt® model recommends an optimal mix of renewable energy, conventional ge
 
 Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussions) page for general usage questions.
 
+## Outline of this Wiki:
+1. Accessing the API and Running a Job
+
+
 ## Accessing the API
 The API is hosted at `https://developer.nrel.gov/api/reopt`. In order to access the API [you need to get an API key](https://developer.nrel.gov/signup). Once you have a key you can access the API with something like:
 
@@ -38,7 +42,7 @@ Note that it can take some time to optimize your Scenario. While the job is runn
 The API response will contain three top level keys:
 - "inputs": all of the inputs that you provided in addition to all the other default values that were used;
 - "outputs": the optimization results; and
-- "messages": information on input validation as well as errors if they occured.
+- "messages": information on input validation as well as errors if they occurred.
 
 [Go here](https://github.com/NREL/REopt-API-Analysis/wiki/Job-Outputs) for information on all the outputs for a job.
 
