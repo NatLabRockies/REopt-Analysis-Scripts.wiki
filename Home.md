@@ -8,8 +8,17 @@ The REopt® model recommends an optimal mix of renewable energy, conventional ge
 Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussions) page for general usage questions.
 
 ## Outline of this Wiki:
-1. Accessing the API and Running a Job
-
+**Using the REopt API (V3+)**
+1. Get API key and setup local environment
+2. Run a job in the API 
+3. Job inputs and outputs
+4. Example scripts to use the REopt API
+5. API endpoints
+**Using the REopt Julia Package**
+6. Example scripts to use the REopt Julia Package
+**Deprecated: Using the V1-V2 REopt API**
+7. V2 "job" inputs and outputs
+8. V2 endpoints
 
 ## Accessing the API
 The API is hosted at `https://developer.nrel.gov/api/reopt`. In order to access the API [you need to get an API key](https://developer.nrel.gov/signup). Once you have a key you can access the API with something like:
