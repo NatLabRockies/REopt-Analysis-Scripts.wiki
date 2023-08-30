@@ -1,9 +1,11 @@
+![image](https://github.com/NREL/REopt-API-Analysis/assets/16725585/a1fa4572-4b40-49ba-b2f1-563e5ce16570)
+
 ## Welcome to the REopt-API-Analysis wiki!
-**NOTE:** The documentation in this wiki is for _using_ the API. For documentation on _developing_ the REopt® API please go [here](https://github.com/NREL/REopt_Lite_API/wiki).
+The REopt® model recommends an optimal mix of renewable energy, conventional generation, and energy storage technologies to meet cost savings and energy performance goals, including the hourly optimal operation of the system.
 
-The REopt API recommends an optimal mix of renewable energy, conventional generation, and energy storage technologies to meet cost savings and energy performance goals, including the hourly optimal operation of the system. In addition to this API, the [REopt Web Tool](https://reopt.nrel.gov/tool) provides an interface for interactively setting up input parameters. [Click here](https://reopt.nrel.gov/) for more information about the REopt model.
+**NOTE:** The documentation in this wiki is for **_using_ the REopt API**. For documentation on **_developing_ the REopt API** please go [here](https://github.com/NREL/REopt_Lite_API/wiki). For documentation on **using the REopt Julia package**, please go [here](https://nrel.github.io/REopt.jl/stable/) (see the REopt API [README](https://github.com/NREL/REopt_API) for more information about when and how to use the API vs. Julia package). Also note that the [**REopt Web Tool**](https://reopt.nrel.gov/tool) provides a free interface for interactively setting up input parameters, and can meet most users' needs. 
 
-Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussions) for general usage questions.
+Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussions) page for general usage questions.
 
 ## Accessing the API
 The API is hosted at `https://developer.nrel.gov/api/reopt`. In order to access the API [you need to get an API key](https://developer.nrel.gov/signup). Once you have a key you can access the API with something like:
@@ -41,4 +43,4 @@ The API response will contain three top level keys:
 [Go here](https://github.com/NREL/REopt-API-Analysis/wiki/Job-Outputs) for information on all the outputs for a job.
 
 
-NOTE: The REopt® web tool has dropped “Lite” from its name to better reflect its status as a comprehensive techno-economic optimization tool that evaluates the economics of distributed solar, wind, battery storage, combined heat and power, geothermal heat pumps, modeled greenhouse gas reductions, and more. Read about [REopt's evolution](https://www.nrel.gov/news/program/2022/reopt-is-not-lite-anymore.html).
+>  **NOTE**: The REopt web tool has dropped “Lite” from its name to better reflect its status as a comprehensive techno-economic optimization tool that evaluates the economics of distributed solar, wind, battery storage, combined heat and power, geothermal heat pumps, modeled greenhouse gas reductions, and more. Read about [REopt's evolution](https://www.nrel.gov/news/program/2022/reopt-is-not-lite-anymore.html).
