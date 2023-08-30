@@ -12,12 +12,12 @@ Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussi
 1. [Get API key and setup local environment](https://github.com/NREL/REopt-Analysis-Scripts/wiki/1.-Get-API-key-and-setup-local-environment)
 2. [Run analyses using the API](https://github.com/NREL/REopt-Analysis-Scripts/wiki/2.-Run-analyses-using-the-API)
 3. [V3 input and output changes](https://github.com/NREL/REopt-Analysis-Scripts/wiki/3.-V3-input-and-output-changes)
-5. API endpoints
+4. [API endpoints](https://github.com/NREL/REopt-Analysis-Scripts/wiki/4.-API-endpoints)
 **Using the REopt Julia Package**
-6. Example scripts to use the REopt Julia Package
+5. Example scripts to use the REopt Julia Package
 **Deprecated: Using the V1-V2 REopt API**
-7. V2 "job" inputs and outputs
-8. V2 endpoints
+6. V2 "job" inputs and outputs
+7. [V2 endpoints](https://github.com/NREL/REopt-Analysis-Scripts/wiki/7.-Deprecated:-v2-Endpoints)
 
 ## Running a REopt "job" in the API
 The REopt API [includes many endpoints](https://github.com/NREL/REopt-API-Analysis/wiki/Endpoints). However, the main use case is running an optimization job and getting the results of the job, which is a two-step process.
