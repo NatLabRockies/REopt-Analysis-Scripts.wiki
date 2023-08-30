@@ -9,7 +9,7 @@ Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussi
 
 ## Outline of this Wiki:
 **Using the REopt API (V3+)**
-1. Get API key and setup local environment
+1. [Get API key and setup local environment](https://github.com/NREL/REopt-Analysis-Scripts/wiki/1.-Get-API-key-and-setup-local-environment)
 2. Run a job in the API 
 3. Job inputs and outputs
 4. Example scripts to use the REopt API
@@ -19,13 +19,6 @@ Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussi
 **Deprecated: Using the V1-V2 REopt API**
 7. V2 "job" inputs and outputs
 8. V2 endpoints
-
-## Accessing the API
-The API is hosted at `https://developer.nrel.gov/api/reopt`. In order to access the API [you need to get an API key](https://developer.nrel.gov/signup). Once you have a key you can access the API with something like:
-
-[https://developer.nrel.gov/api/reopt/stable/help?API_KEY=DEMO_KEY](https://developer.nrel.gov/api/reopt/stable/help?API_KEY=DEMO_KEY)
-
-You will have to replace `DEMO_KEY` with your own key (the `DEMO_KEY` only allows a few hits per day).
 
 ## Running a REopt "job" in the API
 The REopt API [includes many endpoints](https://github.com/NREL/REopt-API-Analysis/wiki/Endpoints). However, the main use case is running an optimization job and getting the results of the job, which is a two-step process.
