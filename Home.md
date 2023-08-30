@@ -11,6 +11,7 @@ Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussi
 **Using the REopt API (V3+)**
 1. [Get API key and setup local environment](https://github.com/NREL/REopt-Analysis-Scripts/wiki/1.-Get-API-key-and-setup-local-environment)
 2. [Run analyses using the API](https://github.com/NREL/REopt-Analysis-Scripts/wiki/2.-Run-analyses-using-the-API)
+3. [V3 input and output changes](https://github.com/NREL/REopt-Analysis-Scripts/wiki/3.-V3-input-and-output-changes)
 5. API endpoints
 **Using the REopt Julia Package**
 6. Example scripts to use the REopt Julia Package
