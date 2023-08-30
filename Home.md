@@ -13,11 +13,17 @@ Please use the [Discussions](https://github.com/NREL/REopt-API-Analysis/discussi
 2. [Run analyses using the API](https://github.com/NREL/REopt-Analysis-Scripts/wiki/2.-Run-analyses-using-the-API)
 3. [V3 input and output changes](https://github.com/NREL/REopt-Analysis-Scripts/wiki/3.-V3-input-and-output-changes)
 4. [API endpoints](https://github.com/NREL/REopt-Analysis-Scripts/wiki/4.-API-endpoints)
+5. [Custom Electric Rates](https://github.com/NREL/REopt-Analysis-Scripts/wiki/5.-Custom-Electric-Rates)
+6. [Common Errors](https://github.com/NREL/REopt-Analysis-Scripts/wiki/6.-Common-Errors)
+
 **Using the REopt Julia Package**
-5. Example scripts to use the REopt Julia Package
+
+7. [Scripts to use the REopt Julia Package](https://github.com/NREL/REopt-Analysis-Scripts/wiki/7.-Scripts-to-use-the-REopt-Julia-Package)
+
 **Deprecated: Using the V1-V2 REopt API**
-6. V2 "job" inputs and outputs
-7. [V2 endpoints](https://github.com/NREL/REopt-Analysis-Scripts/wiki/7.-Deprecated:-v2-Endpoints)
+
+8. [V2 "job" inputs and outputs](https://github.com/NREL/REopt-Analysis-Scripts/wiki/8.-Deprecated:-V2-%22job%22-inputs-and-outputs)
+9. [V2 endpoints](https://github.com/NREL/REopt-Analysis-Scripts/wiki/9.-Deprecated:-v2-Endpoints)
 
 ## Running a REopt "job" in the API
 The REopt API [includes many endpoints](https://github.com/NREL/REopt-API-Analysis/wiki/Endpoints). However, the main use case is running an optimization job and getting the results of the job, which is a two-step process.
