@@ -1,6 +1,6 @@
 ![image](https://github.com/NREL/REopt-API-Analysis/assets/16725585/a1fa4572-4b40-49ba-b2f1-563e5ce16570)
 
-## Welcome to the REopt-API-Analysis wiki!
+## Welcome to the REopt-Analysis-Scripts wiki!
 The REopt® model recommends an optimal mix of renewable energy, conventional generation, and energy storage technologies to meet cost savings and energy performance goals, including the hourly optimal operation of the system.
 
 **NOTE:** The documentation in this wiki is for **_using_ the REopt API**. For documentation on **_developing_ the REopt API** please go [here](https://github.com/NREL/REopt_Lite_API/wiki). For documentation on **using the REopt Julia package**, please go [here](https://nrel.github.io/REopt.jl/stable/) (see the REopt API [README](https://github.com/NREL/REopt_API) for more information about when and how to use the API vs. Julia package). Also note that the [**REopt Web Tool**](https://reopt.nrel.gov/tool) provides a free interface for interactively setting up input parameters, and can meet most users' needs. 
